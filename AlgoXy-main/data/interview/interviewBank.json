@@ -1,0 +1,27 @@
+{
+  "Tech": {
+    "TCS": {
+      "Software Engineer": []
+    },
+    "Infosys": {
+      "QA Engineer": []
+    },
+    "Deloitte": {
+      "Data Analyst": []
+    },
+    "Accenture": {
+      "Software Engineer": []
+    }
+  },
+  "Mechanical": {
+    "Tata Motors": {
+      "Design Engineer": []
+    }
+  },
+  "Civil": {
+    "L&T": {
+      "Site Engineer": []
+    }
+  },
+  "generic": []
+}

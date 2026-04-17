@@ -1,0 +1,422 @@
+[
+  {
+    "role": "Software Engineer",
+    "30days": [
+      "Week 1: Revise DSA basics — arrays, strings, hashmaps",
+      "Week 2: Learn OOP principles and design patterns",
+      "Week 3: Solve 25 LeetCode problems (easy/medium)",
+      "Week 4: Build a CRUD app using any backend framework"
+    ],
+    "60days": [
+      "Week 5: Learn OS and networking fundamentals",
+      "Week 6: Study DBMS — SQL queries, indexing, normalization",
+      "Week 7: Solve 20 more DSA problems (trees, graphs)",
+      "Week 8: Add authentication and deployment to your project"
+    ],
+    "90days": [
+      "Week 9: Learn system design basics (load balancing, caching)",
+      "Week 10: Contribute to an open-source project on GitHub",
+      "Week 11: Mock interviews — 3 sessions minimum",
+      "Week 12: Polish resume, LinkedIn, and apply to 20 companies"
+    ]
+  },
+  {
+    "role": "Data Analyst",
+    "30days": [
+      "Week 1: Master Excel — pivot tables, VLOOKUP, charts",
+      "Week 2: Learn SQL — SELECT, JOIN, GROUP BY, subqueries",
+      "Week 3: Python basics — Pandas and data cleaning",
+      "Week 4: Build a dashboard using Power BI or Tableau"
+    ],
+    "60days": [
+      "Week 5: Learn data visualization best practices",
+      "Week 6: Exploratory data analysis (EDA) on 2 real datasets",
+      "Week 7: Study statistics — mean, median, distributions, correlation",
+      "Week 8: Complete an end-to-end analytics project with storytelling"
+    ],
+    "90days": [
+      "Week 9: Learn advanced SQL — window functions, CTEs",
+      "Week 10: Introduction to Python for automation and reporting",
+      "Week 11: Build a portfolio with 3 public projects on GitHub",
+      "Week 12: Apply for analyst roles and prep for case interviews"
+    ]
+  },
+  {
+    "role": "Mechanical Engineer",
+    "30days": [
+      "Week 1: Revise engineering mechanics and thermodynamics basics",
+      "Week 2: Learn CAD software — SolidWorks or AutoCAD (basic modeling)",
+      "Week 3: Study GD&T and manufacturing processes",
+      "Week 4: Design a simple mechanical component as a mini-project"
+    ],
+    "60days": [
+      "Week 5: Learn FEA basics using ANSYS or SolidWorks Simulation",
+      "Week 6: Study fluid mechanics and heat transfer fundamentals",
+      "Week 7: Work on a team design or simulation project",
+      "Week 8: Explore CNC machining, tolerances, and material selection"
+    ],
+    "90days": [
+      "Week 9: Get certified in SolidWorks or AutoCAD (CSWA level)",
+      "Week 10: Understand product lifecycle management (PLM) basics",
+      "Week 11: Prepare a project portfolio with drawings and simulations",
+      "Week 12: Apply to core mechanical roles and prep for technical interviews"
+    ]
+  },
+  {
+    "role": "Business Analyst",
+    "30days": [
+      "Week 1: Learn SDLC and business analysis fundamentals",
+      "Week 2: Master requirements gathering — user stories, BRD, FRD",
+      "Week 3: Learn SQL for data querying and reporting",
+      "Week 4: Practice process flow diagrams using Lucidchart or Visio"
+    ],
+    "60days": [
+      "Week 5: Study Agile/Scrum methodology and sprint workflows",
+      "Week 6: Learn Excel and Power BI for business dashboards",
+      "Week 7: Work on a case study — identify a business problem, propose solution",
+      "Week 8: Practice stakeholder communication and presentation skills"
+    ],
+    "90days": [
+      "Week 9: Pursue ECBA or CBAP foundation prep",
+      "Week 10: Learn basics of Jira and Confluence for project tracking",
+      "Week 11: Build a portfolio with 2 documented BA case studies",
+      "Week 12: Apply for BA roles and prep for behavioral + case interviews"
+    ]
+  },
+  {
+    "role": "Software Developer",
+    "30days": [
+      "Week 1: Pick a stack (MERN/Django/Spring) and set up environment",
+      "Week 2: Build a functional REST API with CRUD operations",
+      "Week 3: Learn Git version control and branching workflows",
+      "Week 4: Add a frontend UI and connect it to the backend"
+    ],
+    "60days": [
+      "Week 5: Integrate a database — MySQL or MongoDB",
+      "Week 6: Learn authentication — JWT, OAuth basics",
+      "Week 7: Deploy app on a cloud platform (Heroku, Render, or AWS EC2)",
+      "Week 8: Write unit tests and learn basic CI/CD pipelines"
+    ],
+    "90days": [
+      "Week 9: Study Docker and containerization basics",
+      "Week 10: Add WebSocket or real-time feature to your project",
+      "Week 11: Review system design concepts for interviews",
+      "Week 12: Build final portfolio project and apply to developer roles"
+    ]
+  },
+  {
+    "role": "Civil & Structural Engineer",
+    "30days": [
+      "Week 1: Revise structural analysis — beams, trusses, loads",
+      "Week 2: Learn AutoCAD 2D drafting and basic structural drawings",
+      "Week 3: Study IS codes relevant to RCC and steel design",
+      "Week 4: Design a simple slab or beam as a practice project"
+    ],
+    "60days": [
+      "Week 5: Learn STAAD.Pro or ETABS for structural modeling",
+      "Week 6: Study soil mechanics and foundation design basics",
+      "Week 7: Work on a small structural design project end-to-end",
+      "Week 8: Learn quantity estimation and BOQ preparation"
+    ],
+    "90days": [
+      "Week 9: Get familiar with BIM concepts and Revit basics",
+      "Week 10: Study project scheduling with MS Project or Primavera",
+      "Week 11: Prepare a design portfolio with drawings and analysis reports",
+      "Week 12: Apply to structural/civil roles and prep for technical rounds"
+    ]
+  },
+  {
+    "role": "Computer Software Engineer",
+    "30days": [
+      "Week 1: Strengthen CS fundamentals — OS, networks, memory management",
+      "Week 2: Learn or revise a systems language — C++ or Java",
+      "Week 3: Solve 25 DSA problems covering arrays, trees, graphs",
+      "Week 4: Build a small command-line or desktop application"
+    ],
+    "60days": [
+      "Week 5: Study database internals — ACID, indexing, query optimization",
+      "Week 6: Learn REST API design and HTTP protocol deeply",
+      "Week 7: Implement 2–3 classic algorithms from scratch",
+      "Week 8: Add multi-threading or async functionality to your project"
+    ],
+    "90days": [
+      "Week 9: Study distributed systems — CAP theorem, consistency models",
+      "Week 10: Practice system design interviews (HLD + LLD)",
+      "Week 11: Contribute to an open-source repo",
+      "Week 12: Finalize portfolio and apply to product/service companies"
+    ]
+  },
+  {
+    "role": "Teacher",
+    "30days": [
+      "Week 1: Study lesson planning frameworks and Bloom's Taxonomy",
+      "Week 2: Learn classroom management and student engagement techniques",
+      "Week 3: Design 2 full lesson plans for your subject area",
+      "Week 4: Practice teaching a topic out loud or record yourself"
+    ],
+    "60days": [
+      "Week 5: Explore EdTech tools — Google Classroom, Canva for Education",
+      "Week 6: Study formative and summative assessment design",
+      "Week 7: Observe experienced teachers (in-person or YouTube demos)",
+      "Week 8: Build a resource bank of teaching materials for your subject"
+    ],
+    "90days": [
+      "Week 9: Learn differentiated instruction for mixed-ability classrooms",
+      "Week 10: Study curriculum development and learning outcomes",
+      "Week 11: Complete a B.Ed or teaching certificate module if not done",
+      "Week 12: Apply to schools or tutoring platforms with a teaching portfolio"
+    ]
+  },
+  {
+    "role": "Associate Consultant",
+    "30days": [
+      "Week 1: Learn consulting frameworks — MECE, McKinsey 7S, BCG Matrix",
+      "Week 2: Practice structuring business problems and building hypotheses",
+      "Week 3: Improve Excel skills — financial modeling, scenario analysis",
+      "Week 4: Solve 5 consulting case studies (use Case in Point or LOMS)"
+    ],
+    "60days": [
+      "Week 5: Learn PowerPoint storytelling — pyramid principle, slide design",
+      "Week 6: Study industry basics in your target sector (healthcare, BFSI, etc.)",
+      "Week 7: Practice 10 more cases with mock partners",
+      "Week 8: Build a mini case deck on a real business problem"
+    ],
+    "90days": [
+      "Week 9: Research top consulting firms and their practice areas",
+      "Week 10: Network on LinkedIn — connect with consultants, join communities",
+      "Week 11: Prep for behavioral interviews using STAR method",
+      "Week 12: Apply to analyst/associate programs and crack case rounds"
+    ]
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "30days": [
+      "Week 1: Master SolidWorks or CATIA — part, assembly, drawing modules",
+      "Week 2: Study GD&T, fits, tolerances, and surface finish standards",
+      "Week 3: Design a mechanical assembly with BOM and drawings",
+      "Week 4: Learn DFM (Design for Manufacturability) principles"
+    ],
+    "60days": [
+      "Week 5: Learn FEA — stress analysis using ANSYS or SolidWorks Sim",
+      "Week 6: Study mechanisms — gears, cams, linkages, and their design",
+      "Week 7: Reverse engineer an existing product and document it",
+      "Week 8: Learn PDM/PLM tools for design data management"
+    ],
+    "90days": [
+      "Week 9: Get CSWA or CATIA associate certification",
+      "Week 10: Study thermal and fatigue analysis for real design scenarios",
+      "Week 11: Build a design portfolio with 3 detailed CAD projects",
+      "Week 12: Apply to design/R&D roles and prep for technical interviews"
+    ]
+  },
+  {
+    "role": "Sales Executive",
+    "30days": [
+      "Week 1: Learn the sales funnel — prospecting, qualifying, pitching, closing",
+      "Week 2: Study your product domain and competitors deeply",
+      "Week 3: Practice cold calling and cold email writing",
+      "Week 4: Shadow a senior sales rep and track 10 real sales interactions"
+    ],
+    "60days": [
+      "Week 5: Learn CRM tools — Salesforce or HubSpot basics",
+      "Week 6: Study objection handling and negotiation techniques",
+      "Week 7: Set and hit a personal weekly outreach target",
+      "Week 8: Learn how to write a compelling sales proposal or deck"
+    ],
+    "90days": [
+      "Week 9: Study customer success and post-sales relationship management",
+      "Week 10: Track your KPIs — conversion rate, pipeline value, deal velocity",
+      "Week 11: Read 1 sales book (SPIN Selling or The Challenger Sale)",
+      "Week 12: Apply learnings to close 2–3 real or simulated deals"
+    ]
+  },
+  {
+    "role": "Data Engineer",
+    "30days": [
+      "Week 1: Learn Python for data — Pandas, file I/O, APIs",
+      "Week 2: Master SQL — joins, aggregations, window functions, CTEs",
+      "Week 3: Study data warehousing concepts — star schema, fact/dim tables",
+      "Week 4: Build a simple ETL pipeline using Python and SQLite"
+    ],
+    "60days": [
+      "Week 5: Learn Apache Spark basics — RDDs, DataFrames, transformations",
+      "Week 6: Set up and use a cloud data warehouse (BigQuery or Snowflake free tier)",
+      "Week 7: Build an automated data pipeline with scheduling (Airflow intro)",
+      "Week 8: Learn data modeling with dbt (data build tool)"
+    ],
+    "90days": [
+      "Week 9: Study streaming data — Kafka basics and use cases",
+      "Week 10: Learn Docker and deploy your pipeline in a container",
+      "Week 11: Build a portfolio project — end-to-end pipeline on a public dataset",
+      "Week 12: Apply for data engineering roles and prep for SQL + system design rounds"
+    ]
+  },
+  {
+    "role": "Design Engineer",
+    "30days": [
+      "Week 1: Strengthen CAD skills — SolidWorks or AutoCAD 3D modeling",
+      "Week 2: Study material science basics and their design implications",
+      "Week 3: Learn engineering drawing standards and drafting norms",
+      "Week 4: Design and document a functional part from scratch"
+    ],
+    "60days": [
+      "Week 5: Learn FEA for static and thermal analysis",
+      "Week 6: Study design for assembly (DFA) and prototyping methods",
+      "Week 7: Build a complete design project with analysis and BOQ",
+      "Week 8: Get familiar with PLM tools like Windchill or Teamcenter"
+    ],
+    "90days": [
+      "Week 9: Study product development lifecycle and stage-gate process",
+      "Week 10: Get a SolidWorks or AutoCAD certification",
+      "Week 11: Prepare a design portfolio with 3 detailed projects",
+      "Week 12: Apply to design engineer roles and crack technical design interviews"
+    ]
+  },
+  {
+    "role": "Java Developer",
+    "30days": [
+      "Week 1: Revise Java OOP — classes, inheritance, interfaces, generics",
+      "Week 2: Learn Java Collections Framework and exception handling",
+      "Week 3: Study multithreading, concurrency, and Java memory model",
+      "Week 4: Build a console-based Java application end-to-end"
+    ],
+    "60days": [
+      "Week 5: Learn Spring Boot — REST API, dependency injection, Spring MVC",
+      "Week 6: Integrate Spring Boot with MySQL using JPA/Hibernate",
+      "Week 7: Implement JWT authentication in your Spring project",
+      "Week 8: Write JUnit tests and learn basic CI/CD with GitHub Actions"
+    ],
+    "90days": [
+      "Week 9: Learn microservices patterns — API gateway, service discovery",
+      "Week 10: Study Docker and deploy your Spring Boot app in a container",
+      "Week 11: Practice 30 DSA problems in Java for interview prep",
+      "Week 12: Apply for Java/backend roles and prep for technical rounds"
+    ]
+  },
+  {
+    "role": "Data Scientist",
+    "30days": [
+      "Week 1: Revise statistics — probability, distributions, hypothesis testing",
+      "Week 2: Learn Python ML stack — NumPy, Pandas, Scikit-learn",
+      "Week 3: Build and evaluate a classification and a regression model",
+      "Week 4: Do EDA on a Kaggle dataset and document findings"
+    ],
+    "60days": [
+      "Week 5: Study feature engineering, encoding, and scaling techniques",
+      "Week 6: Learn ensemble methods — Random Forest, XGBoost, LightGBM",
+      "Week 7: Study model evaluation — cross-validation, ROC, precision/recall",
+      "Week 8: Complete an end-to-end ML project with deployment (Streamlit/Flask)"
+    ],
+    "90days": [
+      "Week 9: Learn deep learning basics — neural networks in PyTorch or Keras",
+      "Week 10: Study NLP basics — tokenization, TF-IDF, BERT intro",
+      "Week 11: Build a portfolio with 3 public Kaggle/GitHub projects",
+      "Week 12: Apply for data scientist roles and prep for ML + statistics interviews"
+    ]
+  },
+  {
+    "role": "Web Developer",
+    "30days": [
+      "Week 1: Master HTML5 and CSS3 — layouts, flexbox, grid, responsive design",
+      "Week 2: Learn JavaScript fundamentals — DOM, events, ES6+ features",
+      "Week 3: Build a fully responsive multi-page website from scratch",
+      "Week 4: Learn React basics — components, state, props, hooks"
+    ],
+    "60days": [
+      "Week 5: Learn REST API integration — fetch, axios, async/await",
+      "Week 6: Build a React app that consumes a public API",
+      "Week 7: Learn Git and deploy your site on Netlify or Vercel",
+      "Week 8: Intro to backend — Node.js + Express, build a basic API"
+    ],
+    "90days": [
+      "Week 9: Learn database integration — MongoDB or PostgreSQL with backend",
+      "Week 10: Add authentication (JWT or OAuth) to your full-stack app",
+      "Week 11: Build 1 polished full-stack project for portfolio",
+      "Week 12: Apply for frontend/full-stack roles and prep for JS interviews"
+    ]
+  },
+  {
+    "role": "Back End Developer",
+    "30days": [
+      "Week 1: Choose a backend language (Python/Node.js/Java) and learn REST principles",
+      "Week 2: Build a REST API with CRUD operations and proper status codes",
+      "Week 3: Learn SQL — schema design, joins, indexing, transactions",
+      "Week 4: Integrate a relational database with your API"
+    ],
+    "60days": [
+      "Week 5: Implement JWT-based authentication and role-based access",
+      "Week 6: Learn caching basics — Redis, cache invalidation strategies",
+      "Week 7: Write unit and integration tests for your endpoints",
+      "Week 8: Deploy your backend on a cloud platform with environment configs"
+    ],
+    "90days": [
+      "Week 9: Study message queues — RabbitMQ or Kafka basics",
+      "Week 10: Learn Docker and containerize your application",
+      "Week 11: Study system design for backend — rate limiting, pagination, webhooks",
+      "Week 12: Build a portfolio API project and apply for backend roles"
+    ]
+  },
+  {
+    "role": "Research Associate",
+    "30days": [
+      "Week 1: Learn research methodology — qualitative vs quantitative approaches",
+      "Week 2: Master literature review using Google Scholar, ResearchGate, PubMed",
+      "Week 3: Learn data collection methods — surveys, interviews, experiments",
+      "Week 4: Study basic statistics for research — t-tests, ANOVA, correlation"
+    ],
+    "60days": [
+      "Week 5: Learn SPSS, R, or Python for statistical data analysis",
+      "Week 6: Study academic writing — research paper structure, citations (APA/IEEE)",
+      "Week 7: Conduct a small study or secondary data analysis in your domain",
+      "Week 8: Write an abstract or short paper on your findings"
+    ],
+    "90days": [
+      "Week 9: Submit to or review a journal/conference paper",
+      "Week 10: Build a research profile — Google Scholar, ResearchGate, ORCID",
+      "Week 11: Learn grant writing basics and explore research funding opportunities",
+      "Week 12: Apply for research roles and prep for domain knowledge interviews"
+    ]
+  },
+  {
+    "role": "Financial Analyst",
+    "30days": [
+      "Week 1: Learn financial statements — P&L, balance sheet, cash flow",
+      "Week 2: Master Excel for finance — financial modeling, IF, NPV, IRR formulas",
+      "Week 3: Study ratio analysis — liquidity, profitability, leverage ratios",
+      "Week 4: Build a basic 3-statement financial model from scratch"
+    ],
+    "60days": [
+      "Week 5: Learn DCF valuation — free cash flows, WACC, terminal value",
+      "Week 6: Study comparable company analysis (comps) and precedent transactions",
+      "Week 7: Analyze a real public company — revenue model and valuation",
+      "Week 8: Learn Power BI or Tableau for financial reporting dashboards"
+    ],
+    "90days": [
+      "Week 9: Study investment banking or FP&A workflows depending on target role",
+      "Week 10: Pursue CFA Level 1 prep or a financial modeling certification",
+      "Week 11: Build a portfolio — 2 full valuation models on real companies",
+      "Week 12: Apply to analyst roles and prep for finance technical interviews"
+    ]
+  },
+  {
+    "role": "Project Manager",
+    "30days": [
+      "Week 1: Learn project management basics — scope, time, cost, quality triangle",
+      "Week 2: Study Agile and Scrum — sprints, standups, retrospectives",
+      "Week 3: Learn MS Project or Jira for task tracking and sprint boards",
+      "Week 4: Practice writing a project charter and WBS for a real scenario"
+    ],
+    "60days": [
+      "Week 5: Study risk management — risk register, mitigation strategies",
+      "Week 6: Learn stakeholder communication and status reporting",
+      "Week 7: Work on or simulate a cross-functional project end-to-end",
+      "Week 8: Study earned value management (EVM) and project metrics"
+    ],
+    "90days": [
+      "Week 9: Pursue PMP or CAPM exam prep (study guide + mock tests)",
+      "Week 10: Learn resource planning, budgeting, and change management",
+      "Week 11: Build a PM portfolio with documented project case studies",
+      "Week 12: Apply to PM roles and prep for behavioral + scenario-based interviews"
+    ]
+  }
+]

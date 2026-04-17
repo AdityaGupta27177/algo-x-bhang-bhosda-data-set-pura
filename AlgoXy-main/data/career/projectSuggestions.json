@@ -1,0 +1,422 @@
+[
+  {
+    "role": "Software Engineer",
+    "beginner": [
+      "Personal Portfolio Website",
+      "CLI Calculator App",
+      "Student Grade Tracker",
+      "Simple To-Do List App"
+    ],
+    "intermediate": [
+      "Real-Time Chat Application",
+      "URL Shortener Service",
+      "Expense Tracker with Charts",
+      "Job Application Tracker"
+    ],
+    "advanced": [
+      "Distributed File Sharing System",
+      "Code Review Collaboration Tool",
+      "Microservices-Based E-Commerce Platform",
+      "AI-Powered Code Autocomplete Extension"
+    ]
+  },
+  {
+    "role": "Data Scientist / Research Analyst",
+    "beginner": [
+      "COVID-19 Data Visualization Dashboard",
+      "Student Survey Analysis Report",
+      "Movie Ratings EDA on Kaggle",
+      "Weather Data Trend Plotter"
+    ],
+    "intermediate": [
+      "Customer Churn Prediction Model",
+      "Spam Email Classifier",
+      "House Price Prediction with Regression",
+      "Sentiment Analysis on Twitter Data"
+    ],
+    "advanced": [
+      "Real-Time Stock Market Forecasting Pipeline",
+      "Fake News Detection System",
+      "Recommender System for E-Learning Platform",
+      "End-to-End ML Pipeline with Deployment"
+    ]
+  },
+  {
+    "role": "Finance & Accounting Professional",
+    "beginner": [
+      "Personal Budget Tracker",
+      "EMI Calculator App",
+      "Currency Converter Tool",
+      "Simple Invoice Generator"
+    ],
+    "intermediate": [
+      "Stock Portfolio Manager",
+      "Financial Statement Analyzer",
+      "Tax Calculator for Salaried Employees",
+      "Loan Default Risk Predictor"
+    ],
+    "advanced": [
+      "Algorithmic Trading Bot with Backtesting",
+      "Fraud Detection System for Transactions",
+      "Real-Time Financial Dashboard with Live APIs",
+      "Credit Scoring Model using ML"
+    ]
+  },
+  {
+    "role": "Healthcare Professional",
+    "beginner": [
+      "BMI & Calorie Calculator App",
+      "Symptom Checker Chatbot",
+      "Patient Appointment Booking System",
+      "Medicine Reminder App"
+    ],
+    "intermediate": [
+      "Diabetes Risk Prediction Tool",
+      "Hospital Bed Management System",
+      "Mental Health Mood Tracker App",
+      "Medical Report Summarizer using NLP"
+    ],
+    "advanced": [
+      "Disease Diagnosis Assistant using Deep Learning",
+      "AI-Based X-Ray Abnormality Detector",
+      "Telemedicine Platform with Video Consultation",
+      "Electronic Health Records (EHR) System"
+    ]
+  },
+  {
+    "role": "Teacher / Educator",
+    "beginner": [
+      "Student Attendance Tracker",
+      "Quiz Generator App",
+      "Flashcard Study Tool",
+      "Classroom Seating Planner"
+    ],
+    "intermediate": [
+      "Online Quiz Platform with Leaderboard",
+      "Learning Management System (Mini LMS)",
+      "Student Performance Dashboard",
+      "Automated Assignment Grader"
+    ],
+    "advanced": [
+      "Adaptive Learning Platform with AI Recommendations",
+      "Virtual Classroom with Live Whiteboard",
+      "Plagiarism Detection Tool",
+      "Course Completion Predictor using ML"
+    ]
+  },
+  {
+    "role": "Psychologist / Counselor",
+    "beginner": [
+      "Daily Mood Journal App",
+      "Stress Assessment Quiz",
+      "Breathing Exercise Timer App",
+      "Anxiety Self-Help Resource Website"
+    ],
+    "intermediate": [
+      "Mental Health Chatbot with CBT Techniques",
+      "Personality Type Analyzer (MBTI/Big Five)",
+      "Group Therapy Session Scheduler",
+      "Habit Tracker for Behavioral Change"
+    ],
+    "advanced": [
+      "Emotion Detection from Speech using AI",
+      "Depression Risk Prediction from Social Media Posts",
+      "AI Therapist Companion App",
+      "Behavioral Pattern Analyzer Dashboard"
+    ]
+  },
+  {
+    "role": "Journalist / Writer / Editor",
+    "beginner": [
+      "Personal Blog Website",
+      "News Aggregator App",
+      "Writing Prompt Generator",
+      "Word Count & Readability Analyzer"
+    ],
+    "intermediate": [
+      "Automated News Summary Tool",
+      "Fake News Classifier",
+      "Plagiarism Checker Tool",
+      "Multi-Author Blog CMS"
+    ],
+    "advanced": [
+      "Real-Time News Sentiment Dashboard",
+      "AI Article Draft Generator",
+      "Investigative Data Journalism Platform",
+      "NLP-Based Topic Modeling on News Corpus"
+    ]
+  },
+  {
+    "role": "Graphic Designer / Artist",
+    "beginner": [
+      "Digital Portfolio Website",
+      "Color Palette Generator",
+      "Image Filter App",
+      "SVG Icon Creator Tool"
+    ],
+    "intermediate": [
+      "UI/UX Prototype for a Mobile App",
+      "AI-Powered Background Remover",
+      "Logo Generator using Stable Diffusion",
+      "Photo Gallery App with Tagging"
+    ],
+    "advanced": [
+      "AI Art Style Transfer Web App",
+      "Generative Art NFT Showcase Platform",
+      "Design Collaboration Tool (Figma Clone Lite)",
+      "Automated Social Media Post Generator"
+    ]
+  },
+  {
+    "role": "Marketing & Sales Professional",
+    "beginner": [
+      "Product Landing Page",
+      "Email Campaign Template Builder",
+      "Customer Feedback Form with Analytics",
+      "Social Media Post Scheduler UI"
+    ],
+    "intermediate": [
+      "CRM Mini App for Lead Management",
+      "A/B Testing Dashboard",
+      "Marketing Analytics Dashboard",
+      "Sales Funnel Tracker"
+    ],
+    "advanced": [
+      "Customer Lifetime Value Prediction Model",
+      "AI-Powered Ad Copy Generator",
+      "Churn Prediction & Retention Tool",
+      "Multi-Channel Campaign Performance Tracker"
+    ]
+  },
+  {
+    "role": "Lawyer / Legal Professional",
+    "beginner": [
+      "Legal Term Glossary App",
+      "Court Date Reminder System",
+      "Simple NDA Generator",
+      "Case Notes Organizer"
+    ],
+    "intermediate": [
+      "Legal Document Summarizer using NLP",
+      "Contract Clause Analyzer",
+      "Case Management System",
+      "Legal Research Assistant Chatbot"
+    ],
+    "advanced": [
+      "AI Contract Review Tool",
+      "Predictive Case Outcome Model",
+      "Legal Knowledge Graph Builder",
+      "Automated Court Filing System"
+    ]
+  },
+  {
+    "role": "Engineer (Mechanical / Civil / Electrical)",
+    "beginner": [
+      "Unit Converter for Engineering Calculations",
+      "Material Cost Estimator",
+      "Simple Circuit Simulator",
+      "Structural Load Calculator"
+    ],
+    "intermediate": [
+      "CAD Drawing Viewer Web App",
+      "Project Timeline & Resource Planner",
+      "Sensor Data Logger with Visualization",
+      "Bridge Stress Analysis Tool"
+    ],
+    "advanced": [
+      "IoT-Based Industrial Monitoring Dashboard",
+      "Predictive Maintenance System using ML",
+      "3D Building Model Viewer with Three.js",
+      "Automated Engineering Report Generator"
+    ]
+  },
+  {
+    "role": "Economist / Business Analyst",
+    "beginner": [
+      "GDP & Inflation Data Visualizer",
+      "Supply and Demand Simulator",
+      "Business KPI Tracker",
+      "Break-Even Analysis Calculator"
+    ],
+    "intermediate": [
+      "Market Basket Analysis Tool",
+      "Economic Indicator Dashboard",
+      "Business Forecasting Model",
+      "Competitor Price Tracking Scraper"
+    ],
+    "advanced": [
+      "Macroeconomic Simulation Model",
+      "Policy Impact Analysis Tool using ML",
+      "Real-Time Business Intelligence Dashboard",
+      "Startup Valuation Model with Scenario Analysis"
+    ]
+  },
+  {
+    "role": "Musician / Performing Artist",
+    "beginner": [
+      "Online Metronome & Tuner App",
+      "Chord Progression Generator",
+      "Music Practice Session Tracker",
+      "Concert Ticket Booking Page"
+    ],
+    "intermediate": [
+      "Music Genre Classifier using Audio Features",
+      "Lyrics Search & Display App with Spotify API",
+      "Beat Sequencer Web App",
+      "Music Theory Quiz Platform"
+    ],
+    "advanced": [
+      "AI Music Melody Generator",
+      "Real-Time Audio Visualizer",
+      "Collaborative Music Jam Session App",
+      "Voice-Based Emotion Detection from Songs"
+    ]
+  },
+  {
+    "role": "Scientist / Researcher (Physics / Astronomy / Geology)",
+    "beginner": [
+      "Solar System Visualizer",
+      "Periodic Table Interactive App",
+      "Physics Formula Calculator",
+      "Earthquake Data Mapper"
+    ],
+    "intermediate": [
+      "Telescope Observation Log System",
+      "Physics Simulation (Projectile / Pendulum)",
+      "Climate Data Trend Analyzer",
+      "Mineral Identification Guide App"
+    ],
+    "advanced": [
+      "Exoplanet Detection ML Model",
+      "Seismic Activity Prediction System",
+      "3D Galaxy Simulation with WebGL",
+      "Citizen Science Data Collection Platform"
+    ]
+  },
+  {
+    "role": "Social Worker / Psychologist",
+    "beginner": [
+      "Community Resource Directory Website",
+      "Volunteer Sign-Up Portal",
+      "Donation Tracker App",
+      "NGO Event Management Page"
+    ],
+    "intermediate": [
+      "Case Management System for Social Workers",
+      "Vulnerable Population Need Assessment Tool",
+      "Fundraising Campaign Dashboard",
+      "Community Survey & Insights Platform"
+    ],
+    "advanced": [
+      "Poverty Index Prediction using Open Data",
+      "AI-Based At-Risk Youth Identification System",
+      "Social Impact Measurement Dashboard",
+      "Multi-Agency Collaboration Platform"
+    ]
+  },
+  {
+    "role": "Pilot / Aviation Professional",
+    "beginner": [
+      "Flight Route Visualizer on Map",
+      "Pilot Logbook App",
+      "Airport Weather Checker",
+      "Aircraft Weight & Balance Calculator"
+    ],
+    "intermediate": [
+      "Flight Delay Prediction Model",
+      "Air Traffic Simulation (2D)",
+      "Aviation Incident Report Analyzer",
+      "Crew Scheduling Optimizer"
+    ],
+    "advanced": [
+      "Real-Time Flight Tracking Dashboard with APIs",
+      "Machine Learning-Based Turbulence Predictor",
+      "Airport Operations Intelligence System",
+      "Autonomous Drone Path Planning Simulator"
+    ]
+  },
+  {
+    "role": "Fashion Designer / Interior Decorator",
+    "beginner": [
+      "Outfit Mood Board Creator",
+      "Color Scheme Generator for Rooms",
+      "Fashion Trend Blog Website",
+      "Room Layout Planner (Grid-based)"
+    ],
+    "intermediate": [
+      "Virtual Try-On App (UI Prototype)",
+      "Style Recommender based on Body Type",
+      "Interior Design Portfolio Showcase",
+      "Fabric Pattern Generator using Python"
+    ],
+    "advanced": [
+      "AI Outfit Recommendation Engine",
+      "3D Room Visualizer with Three.js",
+      "Trend Forecasting Model from Social Media",
+      "AR Interior Design Preview App (Web-based)"
+    ]
+  },
+  {
+    "role": "Veterinarian / Marine Biologist",
+    "beginner": [
+      "Pet Health Tracker App",
+      "Animal Species Encyclopedia App",
+      "Ocean Creature Identification Guide",
+      "Pet Vaccination Reminder Tool"
+    ],
+    "intermediate": [
+      "Animal Disease Symptom Checker",
+      "Wildlife Tracking Data Dashboard",
+      "Marine Biodiversity Mapping Tool",
+      "Endangered Species Awareness Platform"
+    ],
+    "advanced": [
+      "Animal Behavior Pattern Classifier using ML",
+      "Marine Ecosystem Health Monitoring System",
+      "Wildlife Image Recognition Model (CNN)",
+      "Predictive Model for Animal Disease Outbreaks"
+    ]
+  },
+  {
+    "role": "Stock Broker / Financial Advisor",
+    "beginner": [
+      "Stock Price Lookup App using API",
+      "Simple Investment Calculator",
+      "Personal Net Worth Tracker",
+      "Financial Goals Planner"
+    ],
+    "intermediate": [
+      "Stock Portfolio Tracker with P&L Analysis",
+      "Technical Indicator Dashboard (RSI, MACD)",
+      "Mutual Fund Comparison Tool",
+      "Risk Tolerance Questionnaire App"
+    ],
+    "advanced": [
+      "Algorithmic Trading Strategy Backtester",
+      "Options Pricing Calculator (Black-Scholes)",
+      "AI-Based Stock Screener",
+      "Real-Time Market Sentiment Analyzer from News"
+    ]
+  },
+  {
+    "role": "Historian / Anthropologist / Philosopher",
+    "beginner": [
+      "Historical Timeline Web App",
+      "World Cultures Encyclopedia Site",
+      "Philosophy Quote Generator",
+      "Ancient Civilization Quiz App"
+    ],
+    "intermediate": [
+      "Historical Event Network Graph",
+      "Digital Archive for Local Heritage",
+      "Text Analysis of Historical Documents",
+      "Comparative Religion Information Portal"
+    ],
+    "advanced": [
+      "NLP-Based Historical Text Classifier",
+      "Interactive World History Simulation",
+      "Cultural Similarity Mapping using ML",
+      "Open-Source Oral History Collection Platform"
+    ]
+  }
+]

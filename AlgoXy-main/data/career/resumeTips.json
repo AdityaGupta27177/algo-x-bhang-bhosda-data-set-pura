@@ -1,0 +1,52 @@
+[
+  {
+    "topic": "resume projects",
+    "tips": [
+      "Keep only 2-3 strong projects",
+      "Add GitHub or portfolio links",
+      "Mention measurable impact",
+      "Use action verbs to describe contributions",
+      "Highlight technologies used"
+    ]
+  },
+  {
+    "topic": "resume skills",
+    "tips": [
+      "List only relevant technical and soft skills",
+      "Group skills by category",
+      "Place strongest skills near the top",
+      "Avoid generic skills like 'hardworking'",
+      "Match skills with the job description"
+    ]
+  },
+  {
+    "topic": "resume experience",
+    "tips": [
+      "Use reverse chronological order",
+      "Start each point with an action verb",
+      "Quantify achievements wherever possible",
+      "Keep each bullet short and specific",
+      "Focus on outcomes instead of responsibilities"
+    ]
+  },
+  {
+    "topic": "resume education",
+    "tips": [
+      "Mention degree, college, and graduation year",
+      "Include CGPA only if it is strong",
+      "Add relevant coursework for freshers",
+      "Mention certifications separately",
+      "Keep this section short if you have work experience"
+    ]
+  },
+  {
+    "topic": "resume formatting",
+    "tips": [
+      "Keep resume length to one page if possible",
+      "Use consistent fonts and spacing",
+      "Avoid too many colors or graphics",
+      "Save and share the resume as PDF",
+      "Use clear section headings"
+    ]
+  }
+]

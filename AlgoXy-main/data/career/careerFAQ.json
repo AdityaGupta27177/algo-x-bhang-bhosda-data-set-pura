@@ -1,0 +1,1202 @@
+[
+  {
+    "question": "My CGPA is low. Can I still get placement?",
+    "answer": "Yes. Strong projects, coding skills, and internships matter more than CGPA at most product companies. Many top startups and MNCs have no CGPA cutoff."
+  },
+  {
+    "question": "What is the minimum CGPA required for placements?",
+    "answer": "Service companies like TCS and Infosys typically require 6.0–7.0. Product companies like Google and Amazon focus more on your skills and DSA than your GPA."
+  },
+  {
+    "question": "My CGPA is 5.8. Should I even try for placements?",
+    "answer": "Absolutely. Focus on building strong projects, clearing DSA rounds, and applying off-campus. Many students with low CGPA land ₹10–20 LPA roles through skills alone."
+  },
+  {
+    "question": "Will companies reject me outright because of low CGPA?",
+    "answer": "Some mass recruiters use CGPA as a filter. But most product companies and startups don't. Target those and strengthen your portfolio to compensate."
+  },
+  {
+    "question": "Can I hide my CGPA on my resume?",
+    "answer": "You can omit it, but interviewers may ask. It's better to not hide it and instead redirect attention to your projects and skills section."
+  },
+  {
+    "question": "Does CGPA matter after the first job?",
+    "answer": "Almost never. After your first job, only your work experience, skills, and projects matter. CGPA fades quickly."
+  },
+  {
+    "question": "How do I compensate for a low CGPA during placement?",
+    "answer": "Build 2–3 strong projects, contribute to open source, get a relevant internship, and solve 200+ DSA problems on LeetCode. These signals outweigh GPA for most tech roles."
+  },
+  {
+    "question": "I have a 6.2 CGPA. Which companies can I apply to?",
+    "answer": "Most product startups, mid-size tech companies, and service firms above 6.0 cutoff are accessible. Focus off-campus on LinkedIn, AngelList, and Internshala."
+  },
+  {
+    "question": "Will low CGPA affect my GATE or higher studies?",
+    "answer": "GATE doesn't require a minimum CGPA. For US MS admissions, GPA matters more — aim for a strong GRE and Statement of Purpose to compensate."
+  },
+  {
+    "question": "My CGPA dropped in 2nd year. Can I recover?",
+    "answer": "Yes. Improve in 3rd and 4th year while simultaneously building skills and projects. Placement shortlisters often look at overall trend, not just one bad semester."
+  },
+  {
+    "question": "Is a 7.5+ CGPA enough to get into FAANG?",
+    "answer": "CGPA alone won't get you into FAANG. You need exceptional DSA skills, strong projects, and usually a competitive programming or internship background."
+  },
+  {
+    "question": "My college has no placement cell. What do I do?",
+    "answer": "Apply entirely off-campus. Use LinkedIn, AngelList, Naukri, and direct company career pages. Build a strong GitHub and get referrals through networking."
+  },
+  {
+    "question": "How do I explain a low CGPA in an interview?",
+    "answer": "Be honest and brief. Say you shifted focus to practical skills and projects. Then immediately pivot to your achievements — certifications, hackathons, and internships."
+  },
+  {
+    "question": "Does the type of college (Tier 1 vs Tier 3) affect placement?",
+    "answer": "Tier 1 colleges get more on-campus opportunities. But off-campus applications are blind to your college in many companies — skills are all that matter."
+  },
+  {
+    "question": "I failed a subject in 2nd year. Will it affect placements?",
+    "answer": "Some companies have a no-backlog policy. Clear all backlogs before placement season. Once cleared, most companies won't penalize you further."
+  },
+  {
+    "question": "Can I get into a product company with 6.5 CGPA from a Tier 3 college?",
+    "answer": "Yes, many do. Build a strong LeetCode profile (300+ problems), deploy real projects, and network aggressively on LinkedIn for referrals."
+  },
+  {
+    "question": "How much does CGPA matter for TCS and Infosys?",
+    "answer": "Both have cutoffs — typically 6.0 for TCS and 6.5 for Infosys. Meeting the cutoff is enough; they prioritize aptitude and communication after that."
+  },
+  {
+    "question": "Do startups care about CGPA?",
+    "answer": "Rarely. Startups care about what you can build and how fast you learn. A solid GitHub and deployed project will impress them far more."
+  },
+  {
+    "question": "I have a 9 CGPA but no projects. Am I in a good position?",
+    "answer": "Not as strong as you'd think for product companies. Build 2–3 real projects immediately. CGPA opens doors but projects close offers."
+  },
+  {
+    "question": "Should I retake exams to improve CGPA in 4th year?",
+    "answer": "Only if you have serious backlogs. Otherwise spend that time on DSA, projects, and internship applications — the ROI is far higher."
+  },
+  {
+    "question": "Low CGPA but good competitive programming rating — will companies consider me?",
+    "answer": "Yes. A Codeforces rating of 1600+ or LeetCode top 5% is a strong signal that will override a low GPA for most product companies."
+  },
+  {
+    "question": "I have 5.5 CGPA. Should I do MBA instead?",
+    "answer": "Only if management genuinely interests you. Don't do MBA as a shortcut — top B-schools have their own cutoffs. Upskilling in tech is often a better ROI."
+  },
+  {
+    "question": "What's the difference in CGPA expectations between service and product companies?",
+    "answer": "Service companies (TCS, Wipro) use CGPA as a hard filter (usually 6.0–7.0). Product companies (Amazon, Flipkart) care far more about DSA, system design, and projects."
+  },
+  {
+    "question": "Can I get a good salary package despite low CGPA?",
+    "answer": "Yes. Salary is tied to your skill level and the company, not your CGPA. Many 5.5 CGPA students land ₹15–25 LPA roles through strong technical interviews."
+  },
+  {
+    "question": "Is there any company that doesn't look at CGPA at all?",
+    "answer": "Many do — most funded startups, international companies, and product-focused firms. Always check the JD; if CGPA isn't listed as a requirement, apply confidently."
+  },
+  {
+    "question": "I have no internship experience. Can I still get placed?",
+    "answer": "Yes. Build strong personal projects, contribute to open source, and participate in hackathons. These can substitute for internship experience on your resume."
+  },
+  {
+    "question": "How do I get my first internship with no experience?",
+    "answer": "Start with Internshala and LinkedIn for small startups who hire beginners. Build even a basic project beforehand so you have something to show."
+  },
+  {
+    "question": "Which platforms are best for finding internships?",
+    "answer": "Internshala, LinkedIn, AngelList (Wellfound), LetsIntern, and Unstop. Also check direct career pages of companies you admire."
+  },
+  {
+    "question": "Is an unpaid internship worth doing?",
+    "answer": "Yes, if it's at a reputable company or gives you real work experience. It fills your resume, gives you a reference, and teaches you real-world workflows."
+  },
+  {
+    "question": "How do I cold email a company for an internship?",
+    "answer": "Keep it short: 3 lines — who you are, why you're interested in their specific company, and what you can contribute. Attach your resume and GitHub link."
+  },
+  {
+    "question": "How many internships should I do before placement?",
+    "answer": "Even one solid internship with real contributions is enough. Two is great. Quality matters more than quantity — one internship at a funded startup beats three irrelevant ones."
+  },
+  {
+    "question": "I missed internship season in 2nd year. What now?",
+    "answer": "Apply aggressively in 3rd year. Also look for part-time remote internships year-round on LinkedIn and Wellfound. Many companies hire outside the formal season."
+  },
+  {
+    "question": "Can open source contributions replace an internship on my resume?",
+    "answer": "For product companies, yes — especially if it's a well-known repo (React, TensorFlow, etc.). It shows collaboration, code quality, and real-world contribution."
+  },
+  {
+    "question": "Is a 1-month internship worth listing on my resume?",
+    "answer": "Yes, if you built something real. Add what you did, the tech stack, and any measurable impact. Even short stints show initiative and professionalism."
+  },
+  {
+    "question": "Do Google and Microsoft give internships to 2nd-year students?",
+    "answer": "Yes. Google STEP and Microsoft Explore are specifically designed for first/second-year students. Apply in September–November for the following summer."
+  },
+  {
+    "question": "How do I convert my internship into a full-time offer?",
+    "answer": "Deliver beyond expectations, communicate proactively, and ask your manager for feedback halfway through. Express interest in a full-time role before your last week."
+  },
+  {
+    "question": "I did an internship but didn't learn much. How do I present it?",
+    "answer": "Focus on what you technically touched — even minor contributions. Frame it as 'worked on X using Y technology and contributed to Z outcome.' Never lie, but position well."
+  },
+  {
+    "question": "Should I do a virtual internship or an in-person one?",
+    "answer": "In-person is better for networking and mentorship. But a strong virtual internship at a good company is far better than a mediocre in-person one."
+  },
+  {
+    "question": "I only have college projects. How do I make them look good?",
+    "answer": "Host them on GitHub, deploy them live, and quantify what they do. Add a proper README. Treat every personal project like a portfolio piece, not just coursework."
+  },
+  {
+    "question": "Is a research internship useful for software placements?",
+    "answer": "It shows problem-solving depth and academic rigor. It's especially useful for ML/AI roles, data science positions, and for companies like Google DeepMind or Microsoft Research."
+  },
+  {
+    "question": "How early should I start applying for internships?",
+    "answer": "Start in August–September of your 3rd year for summer internships. For off-season roles, apply year-round since startups hire continuously."
+  },
+  {
+    "question": "What Python roles are most in-demand right now?",
+    "answer": "Data Science, Machine Learning Engineer, Backend Developer (Django/FastAPI), Automation Engineer, and MLOps Engineer are the hottest Python-heavy roles."
+  },
+  {
+    "question": "Is Python enough to get a software engineering job?",
+    "answer": "Python alone isn't enough — you also need DSA, system design basics, and familiarity with at least one framework (Django, FastAPI, or Flask). Add those and you're competitive."
+  },
+  {
+    "question": "Python vs Java — which is better for placements?",
+    "answer": "Both are valid. Python is better for data/ML roles and rapid backend development. Java is stronger for enterprise and Android. Choose based on the role you're targeting."
+  },
+  {
+    "question": "Which framework should a Python developer learn first?",
+    "answer": "For web: FastAPI or Django. For data science: Pandas, NumPy, Scikit-learn. For ML: PyTorch. Pick based on your career goal."
+  },
+  {
+    "question": "Can I get into a product company with only Python skills?",
+    "answer": "Yes, if you pair Python with strong DSA (LeetCode in Python), system design, and a solid project. Language rarely matters as much as problem-solving ability."
+  },
+  {
+    "question": "Is Python used at Google, Amazon, or Microsoft?",
+    "answer": "Heavily. Python is the dominant language at Google for ML, at Amazon for scripting and data pipelines, and at Microsoft for Azure services and AI tools."
+  },
+  {
+    "question": "What salary can a Python developer expect as a fresher?",
+    "answer": "₹4–8 LPA at service companies, ₹10–20 LPA at product startups, and ₹25–40 LPA+ at FAANG or top unicorns depending on skills and interview performance."
+  },
+  {
+    "question": "Python or R for data science roles?",
+    "answer": "Python. It dominates the industry. R is niche and mostly used in academia or specialized analytics teams. Learn Python first, always."
+  },
+  {
+    "question": "Is Django or Flask better for getting hired?",
+    "answer": "Django is more in-demand for full-stack web roles. FastAPI is growing rapidly for API-first backends. Flask is lighter but less common in job postings now."
+  },
+  {
+    "question": "Can I become an ML engineer using only Python?",
+    "answer": "Yes — Python is the standard for ML. Master NumPy, Pandas, Scikit-learn, and PyTorch or TensorFlow, and you'll be competitive for most ML engineer roles."
+  },
+  {
+    "question": "What Python projects impress recruiters most?",
+    "answer": "A deployed ML model with an API endpoint, a data pipeline project, or a real-time web app. Anything with a live URL and a polished GitHub README stands out."
+  },
+  {
+    "question": "How long does it take to become job-ready with Python?",
+    "answer": "6–12 months of focused learning and project building. Start with core Python, then pick a specialization (web or ML), solve DSA in Python, and deploy 2–3 projects."
+  },
+  {
+    "question": "Should I learn Python scripting or application development first?",
+    "answer": "Start with scripting — it's faster to learn, immediately useful, and builds the fundamentals. Application development (web/ML) comes naturally after that."
+  },
+  {
+    "question": "Which Python certifications are worth getting?",
+    "answer": "Google's Professional Data Engineer, AWS ML Specialty, and Coursera's Deep Learning Specialization (deeplearning.ai) carry real weight. Avoid low-quality Udemy certs on your resume."
+  },
+  {
+    "question": "Can I get a backend role knowing only Python and no Java?",
+    "answer": "Yes. Many companies — especially startups — use Python-first backends (Django, FastAPI). You don't need Java for most modern web backend roles."
+  },
+  {
+    "question": "Is DSA in Python accepted in FAANG interviews?",
+    "answer": "Yes. FAANG interviews are language-agnostic. Python is widely accepted and often preferred because it's faster to write during interviews."
+  },
+  {
+    "question": "Should I learn DSA or Web Development first?",
+    "answer": "If your goal is placement at a product company, DSA first. If you want to freelance or join a startup quickly, Web Dev first. They serve different purposes."
+  },
+  {
+    "question": "Can I get a job without DSA?",
+    "answer": "Yes — many startups, agencies, and service companies don't test DSA. But for product companies (Amazon, Google, Flipkart), DSA is non-negotiable."
+  },
+  {
+    "question": "DSA vs Web Dev — which pays more?",
+    "answer": "DSA knowledge enables you to crack high-paying product companies (₹20–50 LPA). Web Dev alone typically gets you ₹5–15 LPA in most markets. DSA has higher ceiling."
+  },
+  {
+    "question": "I'm good at React but weak at DSA. What should I do?",
+    "answer": "Spend 3–4 months solving 200+ LeetCode problems. Keep your React skills sharp on the side. You need both for roles at mid-to-large product companies."
+  },
+  {
+    "question": "How many LeetCode problems do I need to solve for placements?",
+    "answer": "150–200 problems across Easy/Medium/Hard is a solid baseline. Focus on patterns (sliding window, two pointers, BFS/DFS) rather than brute-force grinding."
+  },
+  {
+    "question": "Can a web developer get into Google?",
+    "answer": "Google's SWE roles require strong DSA and system design regardless of your frontend/backend background. Web skills help in team matching but won't replace algorithmic ability."
+  },
+  {
+    "question": "Is full-stack development a good career path?",
+    "answer": "Yes — full-stack developers are in high demand at startups and mid-size companies. Combine it with DSA basics and you're very hireable across the board."
+  },
+  {
+    "question": "Which is better for a fresher — MERN stack or Django+React?",
+    "answer": "Both are excellent. MERN (MongoDB, Express, React, Node) is more in-demand for startups. Django+React gives you Python expertise which has broader applications."
+  },
+  {
+    "question": "Can I skip DSA and focus on system design?",
+    "answer": "No — DSA is tested before system design at almost all companies. System design is asked in senior-level rounds. Master DSA first, then layer in system design."
+  },
+  {
+    "question": "How long does it take to get good at DSA?",
+    "answer": "3–6 months of consistent daily practice (2–3 problems/day). Focus on understanding patterns, not memorizing solutions. Use Striver's DSA sheet or NeetCode 150."
+  },
+  {
+    "question": "Is competitive programming necessary for placements?",
+    "answer": "Not necessary, but helpful. CP trains you to think fast. LeetCode-style problem solving is more directly relevant to placement interviews at most companies."
+  },
+  {
+    "question": "Web Dev or DSA — which is easier to learn?",
+    "answer": "Web Dev has a lower barrier to entry — you can see results immediately. DSA is more conceptually demanding but more transferable across companies and roles."
+  },
+  {
+    "question": "Can I do both DSA and Web Dev simultaneously?",
+    "answer": "Yes, but don't split your time equally. Dedicate 60% to DSA if placement is your goal, 40% to a web project you can showcase. Avoid context-switching too much."
+  },
+  {
+    "question": "What should my resume look like as a fresher?",
+    "answer": "One page, reverse-chronological, ATS-friendly format. Sections: Education, Skills, Projects, Internships/Experience, Achievements. No photos, no colors, no tables."
+  },
+  {
+    "question": "Should I use a template for my resume?",
+    "answer": "Use a clean, minimal template. Jake's Resume (LaTeX) and Canva's simple templates work well. Avoid fancy designs — ATS systems often can't parse them."
+  },
+  {
+    "question": "How many projects should be on my resume?",
+    "answer": "2–3 strong, relevant projects. Each one should have 2–3 bullet points explaining what you built, the tech stack, and the impact or outcome. Quality over quantity."
+  },
+  {
+    "question": "Should I list all my skills on my resume?",
+    "answer": "Only list skills you can answer questions about in an interview. Group them by category: Languages, Frameworks, Tools, Databases. Don't inflate your proficiency."
+  },
+  {
+    "question": "Is a one-page resume mandatory?",
+    "answer": "For freshers, yes. Recruiters spend 6–10 seconds on a resume. A single well-structured page forces you to highlight only what matters."
+  },
+  {
+    "question": "Should I add my photo to my resume?",
+    "answer": "In India, it's common but not recommended for tech roles. International applications should never include a photo. Skip it unless the company explicitly asks."
+  },
+  {
+    "question": "How do I write bullet points for projects on my resume?",
+    "answer": "Use the format: 'Action verb + what you built + technology used + outcome/impact.' Example: 'Built a real-time chat app using Socket.io reducing message latency by 40%."
+  },
+  {
+    "question": "What's an ATS-friendly resume?",
+    "answer": "A resume parseable by Applicant Tracking Systems. Use standard section headings, no tables/columns, common fonts (Arial, Calibri), and include keywords from the job description."
+  },
+  {
+    "question": "Should I list my 12th and 10th marks on my resume?",
+    "answer": "Yes, for fresher resumes in India. List school, percentage/CGPA, and year. Remove them once you have 1–2 years of work experience."
+  },
+  {
+    "question": "How do I list an internship I did in 1st year with no real work?",
+    "answer": "Only list it if you can describe a specific task or technology. If it was purely observational, skip it — a blank space is better than a vague, unsubstantiated bullet."
+  },
+  {
+    "question": "Should I have a LinkedIn link on my resume?",
+    "answer": "Yes — always. Also add your GitHub profile. Make sure both are complete and updated before your resume goes out."
+  },
+  {
+    "question": "Is a summary/objective section necessary?",
+    "answer": "Skip the generic objective statement. Use the space for an extra project or skill. If you do include one, make it specific and tailored to the role."
+  },
+  {
+    "question": "How do I tailor my resume for each job application?",
+    "answer": "Adjust your skills section and project descriptions to match keywords in the job description. This takes 5 minutes and significantly improves ATS pass rates."
+  },
+  {
+    "question": "Should I mention my GitHub star count or LeetCode rating?",
+    "answer": "Yes — include your LeetCode rating (if 1600+) and GitHub link. Mention notable repo stats only if they're impressive (e.g., '50+ GitHub stars')."
+  },
+  {
+    "question": "Can I use ChatGPT to write my resume?",
+    "answer": "Use it as a drafting tool, but always personalize and verify. Generic AI-written resumes sound hollow. Your voice, your specifics — AI just helps structure."
+  },
+  {
+    "question": "How often should I update my resume?",
+    "answer": "After every project, internship, achievement, or skill gained. Keep a 'master resume' with everything, then trim it to one page for each application."
+  },
+  {
+    "question": "What font and font size should I use for a resume?",
+    "answer": "Arial, Calibri, or Garamond at 10–11pt for body text, 12–14pt for section headings. Keep it clean and readable. Never go below 10pt."
+  },
+  {
+    "question": "Should I include hobbies on my resume?",
+    "answer": "Only if they're relevant or genuinely interesting (e.g., competitive programming, open source, writing technical blogs). Skip generic hobbies like 'reading' and 'travelling'."
+  },
+  {
+    "question": "How do I crack TCS NQT?",
+    "answer": "Focus on aptitude (quantitative + reasoning), verbal ability, and coding (2 problems, easy-medium level). Practice mock tests on PrepInsta and TCS iON portal."
+  },
+  {
+    "question": "How do I get into Google as a fresher?",
+    "answer": "Solve 300+ LeetCode problems, practice system design basics, build strong projects, and apply through Google Careers or referrals. Aim for an internship at Google first."
+  },
+  {
+    "question": "What does Nvidia look for in a fresher hire?",
+    "answer": "Strong C++/CUDA knowledge, parallel computing understanding, and solid DSA skills. They care deeply about low-level systems, GPU architecture, and performance optimization."
+  },
+  {
+    "question": "How do I crack Amazon SDE interview?",
+    "answer": "Master 14 Leadership Principles for behavioral rounds, solve LeetCode medium/hard problems, and prepare system design basics. Amazon's bar raiser round is rigorous."
+  },
+  {
+    "question": "What's the Microsoft interview process for freshers?",
+    "answer": "3–4 rounds: coding (DSA heavy), behavioral, and a final with a hiring manager. Focus on LeetCode medium problems, OOP design, and clean code practices."
+  },
+  {
+    "question": "How do I prepare for Infosys InfyTQ?",
+    "answer": "Complete the InfyTQ certification in Python and Database. The campus recruitment test covers aptitude, reasoning, and basic coding. It's less difficult than product company rounds."
+  },
+  {
+    "question": "What does Wipro test in their recruitment process?",
+    "answer": "Wipro's NLTH tests aptitude, verbal ability, coding (easy level), and essay writing. Practice basic coding and aptitude on platforms like HackerRank."
+  },
+  {
+    "question": "How to prepare for Flipkart SDE interview?",
+    "answer": "Flipkart's process is similar to Amazon — strong DSA focus, system design for experienced roles, and behavioral alignment with company values. LeetCode medium/hard is essential."
+  },
+  {
+    "question": "How do I get into a funded startup?",
+    "answer": "Apply through AngelList/Wellfound, LinkedIn, and referrals. Startups care about your GitHub, deployable projects, and communication skills. Email founders directly — it works."
+  },
+  {
+    "question": "What's different about cracking a FAANG vs a service company interview?",
+    "answer": "FAANG focuses heavily on algorithmic problem solving and system design. Service companies (TCS, Wipro) test aptitude, basic coding, and communication. Totally different preparation paths."
+  },
+  {
+    "question": "How do I crack Goldman Sachs or JP Morgan coding interviews?",
+    "answer": "GS tests heavily on C++ and quantitative problem solving. Prepare DSA, probability/statistics, and some financial math. Their technical bar is higher than most banking roles."
+  },
+  {
+    "question": "How do I prepare for Deloitte UST or Accenture placements?",
+    "answer": "These are consulting/IT service firms — prepare aptitude, group discussions, and communication. Coding rounds are present but relatively easy (HackerEarth easy-medium level)."
+  },
+  {
+    "question": "Is a referral necessary to get into big tech companies?",
+    "answer": "Not necessary, but it significantly helps — a referred candidate gets a human review rather than ATS filtering. Network on LinkedIn and reach out to employees directly for referrals."
+  },
+  {
+    "question": "How do I crack the technical interview at a startup?",
+    "answer": "Startups prefer practical over theoretical. Expect to explain your projects in depth, write clean code live, and discuss architecture decisions. Be able to build, not just answer puzzles."
+  },
+  {
+    "question": "What programming language should I use in coding interviews?",
+    "answer": "Use the language you're most comfortable with. Python is fastest to write. Java/C++ are common. Interviewers care about your logic, not your language choice."
+  },
+  {
+    "question": "How do I prepare for system design interviews as a fresher?",
+    "answer": "System design is rarely asked of freshers. If it comes up, learn basics: load balancing, caching, databases, and REST APIs. Use resources like 'System Design Primer' on GitHub."
+  },
+  {
+    "question": "What topics are covered in TCS Digital interview?",
+    "answer": "TCS Digital has a higher technical bar than TCS NQT — expect DSA (medium level), DBMS, OS, and networking concepts. It's similar to a product company interview."
+  },
+  {
+    "question": "How many rounds are there in a typical product company interview?",
+    "answer": "Usually 3–5 rounds: online assessment, 2–3 technical coding rounds, and an HR/behavioral round. Senior roles add system design. Each round typically lasts 45–60 minutes."
+  },
+  {
+    "question": "How do I prepare for technical interviews?",
+    "answer": "Solve 200+ LeetCode problems (focus on medium), revise CS fundamentals (OS, DBMS, Networking, OOP), and practice explaining your thought process out loud."
+  },
+  {
+    "question": "How do I prepare for HR interviews?",
+    "answer": "Prepare answers for: Tell me about yourself, Why this company, Where do you see yourself in 5 years, Strengths and weaknesses, and Conflict resolution scenarios. Be specific and genuine."
+  },
+  {
+    "question": "What should I say in 'Tell me about yourself'?",
+    "answer": "Cover: your background in 1 line, your main technical skills and projects, one achievement, and why you're interested in this role. Keep it to 90 seconds."
+  },
+  {
+    "question": "How do I answer 'Why should we hire you?'",
+    "answer": "Map your skills directly to the job requirements, mention a relevant project, and show genuine enthusiasm for the company's work. Avoid generic answers about being a team player."
+  },
+  {
+    "question": "How do I handle a question I don't know in a technical interview?",
+    "answer": "Say 'I haven't worked with that specifically, but here's how I'd approach it...' and reason from first principles. Showing structured thinking matters more than knowing the answer."
+  },
+  {
+    "question": "How do I practice mock interviews?",
+    "answer": "Use Pramp, Interviewing.io, or peer mock interviews via Discord communities. Record yourself explaining solutions. The more uncomfortable practice you do, the calmer the real thing feels."
+  },
+  {
+    "question": "What CS subjects should I revise before placements?",
+    "answer": "Operating Systems, DBMS (SQL included), Computer Networks, and OOP/OOAD are the most commonly tested. Data Structures and Algorithms are separate but equally critical."
+  },
+  {
+    "question": "How do I explain my projects in a technical interview?",
+    "answer": "Use this structure: what problem it solves, the tech stack, your specific contribution, one challenge you overcame, and what you'd improve. Keep it under 3 minutes."
+  },
+  {
+    "question": "What behavioral questions are commonly asked in placements?",
+    "answer": "Tell me about a time you failed, a time you worked under pressure, a conflict with a teammate, a situation where you showed leadership, and your biggest achievement."
+  },
+  {
+    "question": "How do I deal with nerves before an interview?",
+    "answer": "Do 2–3 mock interviews the week before. Sleep well the night before. Remember interviewers want you to succeed — they're not adversaries. Deep breathing helps."
+  },
+  {
+    "question": "Should I ask questions at the end of an interview?",
+    "answer": "Always. Ask about the team's tech stack, a current challenge they're solving, or what success looks like in the first 3 months. It shows genuine interest and engagement."
+  },
+  {
+    "question": "How important is communication in technical interviews?",
+    "answer": "Critical. Interviewers want to see how you think. Narrate your approach before coding. If you're stuck, say so and think out loud — silence is worse than imperfect reasoning."
+  },
+  {
+    "question": "How do I crack the online assessment (OA) round?",
+    "answer": "Practice on LeetCode, HackerRank, and CodeChef. Time management is key — solve easy/medium problems first, then attempt hard ones. Read all problems before starting."
+  },
+  {
+    "question": "What is a case interview and do tech companies use them?",
+    "answer": "Case interviews are used by consulting firms (McKinsey, Deloitte). Tech companies use coding + system design. If you're targeting consulting, practice case frameworks like MECE."
+  },
+  {
+    "question": "Is it okay to Google during a take-home coding assignment?",
+    "answer": "Yes — take-home tasks are usually open-book. But don't copy code. Write your own solution, document it well, and be ready to explain every line in the follow-up."
+  },
+  {
+    "question": "How do I use LinkedIn to find internships?",
+    "answer": "Set your profile to 'Open to Internships', connect with alumni, follow companies you're interested in, and use the Jobs filter for 'Internship' in your field. Apply within 24 hours of new postings."
+  },
+  {
+    "question": "What's the best way to reach out to someone on LinkedIn for an internship?",
+    "answer": "Send a concise connection request with a personal note: who you are, why you're reaching out, and one specific reason you want to work with their company or team."
+  },
+  {
+    "question": "Is Internshala a good platform for finding real internships?",
+    "answer": "Yes — Internshala is one of the best platforms in India for student internships, especially for roles in tech, marketing, content, and design at small to mid-size companies."
+  },
+  {
+    "question": "How do I get an off-campus internship?",
+    "answer": "Apply through LinkedIn, Wellfound (AngelList), Internshala, and direct company career pages. Build a visible online presence with GitHub and a portfolio. Referrals work very well."
+  },
+  {
+    "question": "Should I apply to internships even if I don't meet all requirements?",
+    "answer": "Yes. If you meet 60–70% of the requirements, apply anyway. Job descriptions are wishlists, not checklists. Show enthusiasm and relevant projects."
+  },
+  {
+    "question": "How many internship applications should I send per week?",
+    "answer": "20–30 tailored applications per week is a healthy cadence. Don't spray the same generic cover letter everywhere — personalize at least the intro paragraph."
+  },
+  {
+    "question": "Is a cover letter necessary for internship applications in India?",
+    "answer": "Not always required, but a brief, well-written cover letter (+email body) significantly improves response rates, especially for roles that get hundreds of applicants."
+  },
+  {
+    "question": "How do I prepare for an internship interview?",
+    "answer": "Review your resume projects thoroughly, prepare 2–3 coding problems in your chosen language, and research the company's product. Internship interviews are less intense than full-time ones."
+  },
+  {
+    "question": "How do I find internships in ML/AI?",
+    "answer": "Apply to funded AI startups on Wellfound, check IITB/IISc research internship portals, and follow ML companies on LinkedIn. Having a deployed ML project is almost mandatory."
+  },
+  {
+    "question": "What's the best time of year to apply for summer internships?",
+    "answer": "September–November for the following year's summer internship. Top companies open applications very early. Don't wait until March — positions fill up fast."
+  },
+  {
+    "question": "Can I do a remote internship while in college?",
+    "answer": "Yes — many companies now offer remote internships. Platforms like Internshala and LinkedIn have 'Remote' filter options. They're flexible and allow you to attend classes simultaneously."
+  },
+  {
+    "question": "What should I do if I get rejected from every internship I apply to?",
+    "answer": "Audit your resume, improve your GitHub with a deployed project, and try lower-barrier platforms like Internshala for smaller companies. A rejection is data — learn from the pattern."
+  },
+  {
+    "question": "How do I get an internship at a product company like Paytm or Razorpay?",
+    "answer": "Apply via LinkedIn or their careers page, get a referral from an employee if possible, and ensure your DSA basics are solid. Their internship interviews are close to full-time SDE rounds."
+  },
+  {
+    "question": "Do I need to email founders directly for startup internships?",
+    "answer": "Yes — cold emailing founders at early-stage startups is surprisingly effective. Be specific about how you can add value, keep it under 100 words, and attach your resume."
+  },
+  {
+    "question": "How do I choose between a software engineering and data science career?",
+    "answer": "SWE is better if you enjoy building products, systems, and APIs. Data science suits you if you enjoy statistics, model building, and deriving insights from data. Both pay well."
+  },
+  {
+    "question": "Should I specialize early or be a generalist?",
+    "answer": "Be a generalist in your first year, then pick a strong specialization by 3rd year. Deep expertise in one area gets you hired; broad skills help you grow afterwards."
+  },
+  {
+    "question": "Is an MBA after B.Tech worth it?",
+    "answer": "Only if you want to pivot to product management, consulting, or business leadership. For staying in tech, an M.Tech or industry certifications have better ROI."
+  },
+  {
+    "question": "Should I work at a startup or a large company first?",
+    "answer": "Startups give faster learning, more ownership, and better stories. Large companies offer structured mentorship and brand value. Neither is universally better — depends on your learning style."
+  },
+  {
+    "question": "Is product management a good career path for engineers?",
+    "answer": "Yes — PMs earn ₹20–80 LPA and the role is highly rewarding. You need 1–3 years of engineering experience first, then transition. Learn product thinking on the side now."
+  },
+  {
+    "question": "Should I go for higher studies (MS/MTech) or directly work?",
+    "answer": "Work if you want to build things and earn quickly. Go for MS if you want research, specialized roles (AI/ML), or access to US/European job markets. Both are valid."
+  },
+  {
+    "question": "Is DevOps a good career choice?",
+    "answer": "Very good. DevOps engineers are in high demand with salaries of ₹8–30 LPA. Learn Docker, Kubernetes, CI/CD pipelines, and AWS/GCP. Less algorithmic barrier than SWE."
+  },
+  {
+    "question": "What's the scope of cybersecurity as a career in India?",
+    "answer": "Growing rapidly — especially with government mandates and startup security needs. Roles in penetration testing, SOC analysis, and cloud security are in demand. Certifications like CEH and OSCP help."
+  },
+  {
+    "question": "Is it better to work in India or go abroad?",
+    "answer": "Abroad (US, Canada, Europe) offers 4–8x higher salaries but higher cost of living. India's top product companies now offer competitive packages. It's a personal and financial decision."
+  },
+  {
+    "question": "Should I target service companies or product companies?",
+    "answer": "Product companies for higher pay and technical growth. Service companies for stability and easier entry. Ideally, crack a product company — you can always go to a service company, not always vice versa."
+  },
+  {
+    "question": "What's the scope of blockchain and Web3 careers?",
+    "answer": "Highly volatile industry. Niche and high-paying during bull markets, sparse during bear markets. Don't build your entire career on it as a fresher unless you're deeply passionate."
+  },
+  {
+    "question": "Is game development a viable career in India?",
+    "answer": "Growing but still niche in India. Companies like Nazara and PlaySimple hire. For a stable career, pair game dev skills with general SWE skills. Abroad offers more opportunities."
+  },
+  {
+    "question": "How do I know which specialization suits me?",
+    "answer": "Do small projects across areas (web, ML, systems) for 2 weeks each. See what you enjoy most and where your strengths lie. Enjoyment + market demand = ideal specialization."
+  },
+  {
+    "question": "How do I negotiate my salary offer?",
+    "answer": "Research market rates on LinkedIn Salary, Glassdoor, and AmbitionBox. Counter with data, not just desire. Ask for 10–15% above the offer as a starting point, confidently."
+  },
+  {
+    "question": "Can I negotiate a fresher offer from a product company?",
+    "answer": "Yes, many product companies have flexible bands. Once you have a competing offer, use it as leverage. Even without one, you can ask if there's flexibility in the CTC."
+  },
+  {
+    "question": "What components make up a CTC package?",
+    "answer": "CTC = Base salary + Variable pay + Joining bonus + RSUs/ESOPs + Benefits (health insurance, food allowance). Always ask for the breakup. In-hand is usually 60–75% of CTC."
+  },
+  {
+    "question": "Should I accept the first offer I get?",
+    "answer": "Only if it's genuinely good or you have no competing options. If you're in active interviews elsewhere, take 3–5 days to decide and continue those conversations in parallel."
+  },
+  {
+    "question": "Is it wrong to reject a campus placement offer?",
+    "answer": "Ethically, only reject if you have a confirmed better offer in hand. Rejecting without a backup is risky. Some colleges block you from further placement rounds if you reject."
+  },
+  {
+    "question": "What's a typical fresher salary at top product companies in India?",
+    "answer": "Top companies like Google, Microsoft, and Atlassian offer ₹40–80 LPA for freshers. Mid-tier product companies offer ₹12–25 LPA. Service companies typically offer ₹3.5–8 LPA."
+  },
+  {
+    "question": "How do I compare two job offers?",
+    "answer": "Compare in-hand monthly salary, learning opportunity, team quality, growth trajectory, location, work-life balance, and company stability. High CTC at a toxic startup isn't always the right pick."
+  },
+  {
+    "question": "What are RSUs and should I consider them?",
+    "answer": "Restricted Stock Units are company shares vested over time (usually 4 years). At top companies, they can double your effective package. Factor them in, but don't bet on unprofitable startups' ESOPs."
+  },
+  {
+    "question": "I'm extremely anxious about placements. What do I do?",
+    "answer": "Break it into small daily tasks — solve 2 LeetCode problems, apply to 5 companies, revise one CS topic. Placement anxiety thrives on vagueness. Structured action kills it."
+  },
+  {
+    "question": "What if I don't get placed during campus season?",
+    "answer": "Most engineers who don't get campus placements find jobs off-campus within 6–12 months. Build skills, apply online, attend walk-ins, and network. Campus is not the only door."
+  },
+  {
+    "question": "How do I stay motivated during a long job search?",
+    "answer": "Set weekly milestones (applications sent, problems solved, projects completed). Track your progress. Celebrate small wins. Talk to seniors who made it through similar struggles."
+  },
+  {
+    "question": "Is it normal to get rejected 10+ times?",
+    "answer": "Absolutely. Most engineers face 10–30 rejections before landing their first offer. Each rejection narrows down what needs fixing. Treat it as a calibration tool, not a verdict."
+  },
+  {
+    "question": "How do I handle rejection after getting far in the interview process?",
+    "answer": "Email a polite thank-you and ask for brief feedback. Reflect for a day, then get back to preparation. Late-stage rejections often mean you're close — don't give up."
+  },
+  {
+    "question": "Should I compare my progress with classmates during placement season?",
+    "answer": "Avoid it. Everyone has a different timeline, network, and opportunity set. Someone placed in August tells you nothing about your own December placement. Focus inward."
+  },
+  {
+    "question": "How do I maintain consistency in preparation over months?",
+    "answer": "Build a small, sustainable daily routine instead of intense bursts. 1.5–2 hours of focused DSA and 30 minutes of project work daily beats a 10-hour weekend grind."
+  },
+  {
+    "question": "Are hackathons useful for placements?",
+    "answer": "Yes — winning or reaching finals at recognized hackathons (Smart India Hackathon, HackMIT, etc.) is a strong resume signal. They also build real skills under pressure."
+  },
+  {
+    "question": "Which hackathons should I participate in as a 1st/2nd year student?",
+    "answer": "Smart India Hackathon, HackX, college hackathons, and 24-hour MLH-affiliated events. Start with internal college hackathons to build confidence, then scale up."
+  },
+  {
+    "question": "Does open source contribution help in placements?",
+    "answer": "Significantly for product companies. Contributing to established repos (React, TensorFlow, Kubernetes) demonstrates real-world coding, collaboration, and professional code standards."
+  },
+  {
+    "question": "How do I start contributing to open source with no experience?",
+    "answer": "Start with 'good first issue' tags on GitHub. Fix documentation, tests, or small bugs. Projects like freeCodeCamp, EddieHub, and CNCF are beginner-friendly."
+  },
+  {
+    "question": "Are online certifications from Coursera/Udemy useful?",
+    "answer": "Courses from Google, IBM, DeepLearning.ai, and AWS on Coursera carry real weight. Udemy certificates don't — but the skills learned from good Udemy courses are still valuable."
+  },
+  {
+    "question": "Should I do Google Summer of Code (GSoC)?",
+    "answer": "If you can get in, absolutely — GSoC is a top-tier credential that impresses FAANG recruiters and provides a stipend. It requires strong coding and open source familiarity."
+  },
+  {
+    "question": "What are the best coding competitions for placement preparation?",
+    "answer": "LeetCode Weekly Contests, Codeforces Rounds, Google Kickstart/Code Jam, and ACM-ICPC. Competitive programming improves speed and accuracy under pressure."
+  },
+  {
+    "question": "Does blogging about tech help in placements?",
+    "answer": "Yes — a well-maintained technical blog on Medium or Hashnode shows communication skills, depth of understanding, and personal branding. Recruiters occasionally look at them."
+  },
+  {
+    "question": "What's the difference between on-campus and off-campus placements?",
+    "answer": "On-campus: companies visit your college for structured drives. Off-campus: you apply directly via job portals, referrals, and cold outreach. Both can result in excellent offers."
+  },
+  {
+    "question": "Is off-campus placement harder than on-campus?",
+    "answer": "It requires more self-initiative, but the opportunities can be far better. Off-campus gives you access to thousands of companies vs. the 20–50 that visit your campus."
+  },
+  {
+    "question": "How do I prepare for off-campus drives?",
+    "answer": "Build a strong LinkedIn profile, keep your GitHub active, practice DSA independently, and apply consistently. Off-campus is a numbers game — apply broadly and follow up."
+  },
+  {
+    "question": "Which job portals are best for off-campus applications?",
+    "answer": "LinkedIn, Naukri, Indeed, Wellfound (AngelList), Glassdoor, and direct company career pages. For startups specifically, Wellfound and LinkedIn are the most effective."
+  },
+  {
+    "question": "Can I get into a good company without campus placement?",
+    "answer": "Yes — many engineers at top companies got in off-campus. Skills, projects, and networking matter more than how you got in. Companies don't track your source."
+  },
+  {
+    "question": "How do referrals work and how do I get them?",
+    "answer": "An employee refers you internally, which bumps your resume past ATS. To get one, reach out politely to employees on LinkedIn with a personalized message and attach your resume."
+  },
+  {
+    "question": "Can I appear for multiple companies' placement tests simultaneously?",
+    "answer": "Yes — apply to everything that interests you. Accepting and rejecting offers has its own etiquette, but appearing for multiple tests simultaneously is completely normal and expected."
+  },
+  {
+    "question": "What happens if I reject a placement offer?",
+    "answer": "Depends on your college policy. Some allow you to sit for further drives; some don't after you accept. Always read the placement cell rules. Never accept if you plan to refuse."
+  },
+  {
+    "question": "What is a PPO (Pre-Placement Offer) and how do I get one?",
+    "answer": "A PPO is a full-time offer given by a company to an intern before campus placements. It's the best outcome of an internship. Perform exceptionally, ask for feedback, and express interest."
+  },
+  {
+    "question": "Is it possible to switch from service company to product company after joining?",
+    "answer": "Yes — many do. Build skills on the side (DSA, system design, new tech), do projects after work, and apply after 6–12 months. It requires discipline but is very achievable."
+  },
+  {
+    "question": "What's the best way to use LinkedIn for job searching?",
+    "answer": "Optimize your headline, add a clear 'About' section, list all skills and projects, set 'Open to Work', and post regularly about what you're learning. Recruiters search for candidates actively."
+  },
+  {
+    "question": "How do I get a LinkedIn recommendation?",
+    "answer": "Ask your manager, mentor, or peer from an internship or project. Be specific about what you'd like them to highlight. Give recommendations first — people tend to reciprocate."
+  },
+  {
+    "question": "How do I build a good GitHub profile?",
+    "answer": "Pin 3–5 strong repos, write detailed READMEs with screenshots and demo links, maintain a green contribution graph, and include deployed projects. Treat it as your work portfolio."
+  },
+  {
+    "question": "Should I deploy my projects?",
+    "answer": "Always. A live URL on your resume is 10x more impressive than a GitHub link. Use Vercel or Netlify for frontends, Railway or Render for backends, and Hugging Face for ML demos."
+  },
+  {
+    "question": "How do I build a personal portfolio website?",
+    "answer": "Use React + TailwindCSS or a simple HTML/CSS template. Include: About, Skills, Projects (with live links), and Contact. Deploy on Vercel or GitHub Pages for free."
+  },
+  {
+    "question": "Is Twitter/X useful for tech networking?",
+    "answer": "Yes — many engineers and founders are active there. Share what you're building, comment on interesting threads, and connect with people in your niche. It builds a visible online presence."
+  },
+  {
+    "question": "How do I network at tech events and meetups?",
+    "answer": "Have your elevator pitch ready (30 seconds: who you are, what you build). Ask questions, be genuinely curious, and follow up on LinkedIn within 24 hours. Don't hard-pitch — just connect."
+  },
+  {
+    "question": "Should I participate in college tech clubs?",
+    "answer": "Yes — being a core member or lead of a coding club, AI club, or hackathon committee builds leadership experience, networks, and often gives early internship opportunities."
+  },
+  {
+    "question": "What resources should I use for DSA preparation?",
+    "answer": "Striver's A2Z DSA Sheet, NeetCode 150, and LeetCode's topic-wise practice. For concepts: Abdul Bari (YouTube), Striver (YouTube), and the book 'CLRS' for deeper understanding."
+  },
+  {
+    "question": "What are the best resources for system design?",
+    "answer": "Grokking System Design, System Design Primer (GitHub), ByteByteGo, and Alex Xu's 'System Design Interview' book. For freshers, focus on basics: caching, DBs, and scaling."
+  },
+  {
+    "question": "What's the best way to learn machine learning from scratch?",
+    "answer": "Andrew Ng's ML Specialization (Coursera), fast.ai, and 'Hands-On Machine Learning' by Aurélien Géron. Do a Kaggle competition early to ground theory in practice."
+  },
+  {
+    "question": "What free resources can I use for placement preparation?",
+    "answer": "LeetCode free tier, GeeksForGeeks, Striver's DSA sheet (free), Love Babbar's roadmap, Abdul Bari on YouTube, and InterviewBit. You don't need paid content to crack placements."
+  },
+  {
+    "question": "Is the Striver DSA sheet sufficient for placements?",
+    "answer": "Yes — completing Striver's 180/A2Z sheet along with understanding each topic will prepare you for 80% of placement interviews including top product companies."
+  },
+  {
+    "question": "How do I crack DBMS interview questions?",
+    "answer": "Focus on SQL (joins, aggregations, subqueries), normalization (1NF–BCNF), indexing, transactions (ACID), and stored procedures. Practice SQL on LeetCode and HackerRank's SQL section."
+  },
+  {
+    "question": "How do I prepare OS for placement interviews?",
+    "answer": "Focus on process management, scheduling algorithms, memory management (paging, segmentation), deadlocks, and file systems. GFG and Gate Smashers on YouTube are good resources."
+  },
+  {
+    "question": "What's the best way to prepare for aptitude tests?",
+    "answer": "Practice daily on IndiaBix, PrepInsta, and Testbook. Focus on quantitative aptitude, logical reasoning, and verbal ability. Consistency over 4–6 weeks is more effective than cramming."
+  },
+  {
+    "question": "Should I do a full-time course or self-study for placement prep?",
+    "answer": "Self-study with free resources is enough if you're disciplined. Paid courses (like Striver's DSA course or Scaler) add structure and community — useful if you struggle with consistency."
+  },
+  {
+    "question": "How do I crack LeetCode hard problems?",
+    "answer": "Don't start with hard problems. Build up through medium ones first. When you tackle hard, break it into subproblems, look at the hint after 20–30 minutes, and study the editorial."
+  },
+  {
+    "question": "What is the Blind 75 and should I use it?",
+    "answer": "Blind 75 is a curated list of 75 LeetCode problems covering key patterns. It's a solid starting point but supplement with NeetCode 150 or Striver's sheet for broader coverage."
+  },
+  {
+    "question": "How do I learn competitive programming for beginners?",
+    "answer": "Start with CodeChef Starters or Codeforces Div. 3 contests. Learn C++ for CP. Focus on greedy, sorting, and basic graph problems first before moving to advanced DP."
+  },
+  {
+    "question": "Is it too late to start placement preparation in 3rd year?",
+    "answer": "Not at all — 3rd year is actually the standard time to start seriously. 12–18 months of focused preparation before placement season is more than sufficient."
+  },
+  {
+    "question": "Should I join a placement coaching institute?",
+    "answer": "Only if you need accountability and structured guidance. Free resources cover 90% of what's needed. Institutes like Scaler or AlgoUniversity are worthwhile for some students."
+  },
+  {
+    "question": "What role does communication skill play in placements?",
+    "answer": "Huge — especially in HR rounds, group discussions, and final-round interviews. Practice speaking about your projects clearly, work on English fluency, and do mock GDs with peers."
+  },
+  {
+    "question": "How do I improve my spoken English for interviews?",
+    "answer": "Speak English for 30 minutes daily — summarize what you learned, explain concepts out loud, or discuss tech with peers. Watching English tech talks on YouTube also helps naturally."
+  },
+  {
+    "question": "Is it important to know about the company before the interview?",
+    "answer": "Critical. Know their product, recent news, tech stack, and competitors. Interviewers often ask 'Why us?' and generic answers are immediately obvious and off-putting."
+  },
+  {
+    "question": "Should I practice on a whiteboard or a computer for coding interviews?",
+    "answer": "Practice on paper/whiteboard at least 20% of the time. Many companies (including Google) still use whiteboard-style coding. It trains you to think without an IDE crutch."
+  },
+  {
+    "question": "What is the best IDE to use for online assessments?",
+    "answer": "Use whichever you're most productive in. Most OA platforms support Python, Java, and C++. Practice in the platform's built-in editor beforehand so the UI doesn't slow you down."
+  },
+  {
+    "question": "How do I manage time during a coding assessment?",
+    "answer": "Read all problems first. Solve the easiest one completely, then move to harder ones. Partial solutions with comments often score partial marks — never leave a blank answer."
+  },
+  {
+    "question": "What's the difference between in-hand salary and CTC?",
+    "answer": "CTC is total cost to company (includes PF, gratuity, bonuses, insurance). In-hand is what hits your bank monthly — typically 60–75% of CTC depending on the breakdown."
+  },
+  {
+    "question": "What is a bond clause and should I be worried?",
+    "answer": "Some service companies (Infosys, Wipro) have 1–2 year bonds with a penalty for early exit. Read the offer letter carefully. Bonds are enforceable — understand what you're signing."
+  },
+  {
+    "question": "How do I manage a job offer deadline while waiting for other results?",
+    "answer": "Request a deadline extension — most companies allow 3–7 extra days politely. If not, evaluate the offer on its own merits. Never accept with a plan to renege unless absolutely necessary."
+  },
+  {
+    "question": "What if a company rescinds my offer after I've already resigned elsewhere?",
+    "answer": "Always keep your start date as a buffer. Get everything in writing — signed offer letter, background check clearance. Joining date confirmation via email is your legal safety net."
+  },
+  {
+    "question": "Is it ethical to hold multiple offers?",
+    "answer": "Holding multiple unsigned offers while deciding is fine. Signing and then backing out is ethically problematic and can burn bridges. Make decisions quickly and communicate clearly."
+  },
+  {
+    "question": "How do I ask for a joining date extension?",
+    "answer": "Email HR professionally: explain your reason (another commitment, visa, relocation), request a specific new date, and express continued enthusiasm. Most companies accommodate one extension."
+  },
+  {
+    "question": "What questions should I ask during the offer negotiation call?",
+    "answer": "Ask about: salary band flexibility, joining bonus, WFH/hybrid policy, tech stack, team size, and growth trajectory. These are standard professional questions — don't hesitate to ask."
+  },
+  {
+    "question": "What is an ESOP and is it valuable?",
+    "answer": "Employee Stock Option Plan gives you the right to buy company shares at a fixed price. Valuable at funded or pre-IPO startups with growth potential. Liquid only if the company gets acquired or IPOs."
+  },
+  {
+    "question": "Should I join a company just because the salary is high?",
+    "answer": "Not only. Consider learning opportunity, tech stack, team culture, work-life balance, and growth trajectory. A ₹2–3 LPA difference in early career matters far less than what you'll learn."
+  },
+  {
+    "question": "How do I know if a startup is credible before joining?",
+    "answer": "Check Crunchbase for funding history, LinkedIn for employee reviews, Glassdoor for culture, and ask to speak with team members during the offer stage. A good company will welcome this."
+  },
+  {
+    "question": "Is a gap year after engineering harmful for placements?",
+    "answer": "Not if you use it productively. Build skills, contribute to open source, or work on a startup. Be ready to explain what you did during the gap confidently and specifically."
+  },
+  {
+    "question": "How do I get a referral from someone I've never met?",
+    "answer": "Connect on LinkedIn with a personalized message, engage with their content first, then politely ask — mention the specific role, your background, and your fit in 3 sentences."
+  },
+  {
+    "question": "Is it better to apply to many companies or a few?",
+    "answer": "Both — apply broadly (50+ companies) to maximize opportunities, but do targeted preparation for your top 5–10. Spray and pray for volume, sniper approach for dream companies."
+  },
+  {
+    "question": "How do I stay updated with tech industry trends?",
+    "answer": "Follow Hacker News, TechCrunch, The Pragmatic Engineer newsletter, and YouTube channels like Fireship and ByteByteGo. Spend 15 minutes daily staying informed — it shows in interviews."
+  },
+  {
+    "question": "What are the highest-paying tech domains for freshers?",
+    "answer": "ML/AI Engineering, Quantitative Finance (algo trading), Chip Design (Nvidia/Intel), and FAANG SWE roles. All require deep technical skills — no shortcuts."
+  },
+  {
+    "question": "Can I switch to core engineering (VLSI, Mech) roles after doing software in college?",
+    "answer": "It's harder but not impossible. Gate exams, PSU recruitments, or M.Tech in the core domain are typical paths. Pure core roles are harder to break into without relevant skills."
+  },
+  {
+    "question": "Should I apply for roles outside my branch (e.g., CS student applying for finance roles)?",
+    "answer": "Absolutely. Many CS students enter fintech, quant, product management, and consulting roles. Your degree matters less than your skills and domain knowledge."
+  },
+  {
+    "question": "What is a 'return offer' and how common is it?",
+    "answer": "A return offer is a full-time offer extended after an internship. Very common at large companies like Google, Microsoft, and Atlassian. Converting an internship is the most reliable path into top companies."
+  },
+  {
+    "question": "How do I write a cold email for a job application?",
+    "answer": "Subject: [Role] Application – [Your Name]. Body: 1 line intro, 2 lines on your relevant experience/project, 1 line asking for 15 minutes. Keep total email under 100 words."
+  },
+  {
+    "question": "How do I build domain knowledge in a field I'm interested in?",
+    "answer": "Read industry blogs, take one online course, build a small project, and follow domain experts on LinkedIn and Twitter. 3 months of consistent learning makes you conversational in any domain."
+  },
+  {
+    "question": "Should I start a startup instead of looking for a job?",
+    "answer": "Only if you have a clear problem, a cofounder, and some savings. Don't do it as an escape from job search. Work 1–2 years first — the experience, network, and financial cushion will make your startup far more likely to succeed."
+  },
+  {
+    "question": "Is a 2-year bond at TCS or Infosys worth it?",
+    "answer": "Depends on your financial situation. If you need income and have no better options, it's a starting point. But plan your exit at the 2-year mark actively — upskill in parallel from day one."
+  },
+  {
+    "question": "What is the campus placement process at most companies?",
+    "answer": "Typically: Resume shortlisting → Online Assessment (aptitude + coding) → Technical Interview Round 1 → Technical Round 2 → HR Interview → Offer. Process varies by company."
+  },
+  {
+    "question": "Should I mention my side projects if they're not completed?",
+    "answer": "Only if they're substantially built. Mention them as 'In Progress' with what's done. An unfinished project with a clear purpose and some code is still better than nothing."
+  },
+  {
+    "question": "Can I apply to the same company twice after rejection?",
+    "answer": "Usually after 6–12 months. Many companies have a reapplication policy. Use that time to genuinely improve your skills so the next application is meaningfully stronger."
+  },
+  {
+    "question": "What is the best way to prepare for Amazon's Leadership Principles round?",
+    "answer": "Write 2–3 STAR stories (Situation, Task, Action, Result) for each of Amazon's 16 Leadership Principles. Especially focus on: Customer Obsession, Ownership, Dive Deep, and Bias for Action."
+  },
+  {
+    "question": "How long should I prepare before applying for jobs?",
+    "answer": "For service companies: 1–2 months is enough. For product companies: 3–6 months of consistent preparation. For FAANG: 6–12 months of deep DSA, system design, and project work."
+  },
+  {
+    "question": "Is there age discrimination in tech hiring?",
+    "answer": "At the fresher level, no. Companies care about skills and potential. A 23-year-old and a 26-year-old applying for the same entry-level role are evaluated identically on merit."
+  },
+  {
+    "question": "What are some red flags to watch out for in a job offer?",
+    "answer": "Very high variable pay component, vague role description, bond clause longer than 1 year, unlisted company on Crunchbase or LinkedIn, and pressure to accept same-day without time to review."
+  },
+  {
+    "question": "Should I include my CGPA if it's below 7?",
+    "answer": "You can omit it, but it may be asked. If the company lists no CGPA filter and your skills are strong, including it is fine — own your journey. If there's a cutoff, check before applying."
+  },
+  {
+    "question": "How many DSA topics should I cover for placement season?",
+    "answer": "Core topics: Arrays, Strings, Linked Lists, Stacks, Queues, Trees, Graphs (BFS/DFS), Dynamic Programming, Recursion, Backtracking, and Sorting. That covers 90% of interview questions."
+  },
+  {
+    "question": "What is the best way to revise DSA quickly before an interview?",
+    "answer": "Go through the NeetCode 150 or Blind 75, solve each one without looking at solutions, and review patterns not individual problems. A week of focused revision is highly effective."
+  },
+  {
+    "question": "Should I practice problems on LeetCode, HackerRank, or Codeforces?",
+    "answer": "LeetCode for placement prep — its question set mirrors actual interview questions most closely. Codeforces for competitive programming. HackerRank for company-specific practice."
+  },
+  {
+    "question": "How do I deal with imposter syndrome during placement season?",
+    "answer": "Track what you've built and learned — you know more than you think. Compare yourself to your past self, not peers. Everyone feels underprepared; the ones who push through win."
+  },
+  {
+    "question": "How do I prepare for group discussions (GD)?",
+    "answer": "Read current affairs and tech news weekly. Practice structured argumentation — state your point, support with data/example, acknowledge counterpoints. Aim to speak 2–3 times in a GD, not dominate it."
+  },
+  {
+    "question": "What is expected in a case study round for consulting placements?",
+    "answer": "Structure your thinking (MECE framework), ask clarifying questions, quantify assumptions, and communicate your reasoning clearly. Practice with Case in Point book and peer mock cases."
+  },
+  {
+    "question": "Is Python or C++ better for competitive programming?",
+    "answer": "C++ is the standard for CP due to speed and STL. Python is too slow for time-constrained competitive problems. But for placement DSA interviews, Python is perfectly fine."
+  },
+  {
+    "question": "How important is networking compared to technical skills?",
+    "answer": "Both matter. Technical skills get you through the interview; networking gets your resume reviewed in the first place. Strong engineers with zero network still get jobs — it just takes longer."
+  },
+  {
+    "question": "What is the best daily schedule for placement preparation?",
+    "answer": "Morning: 2 DSA problems. Afternoon: 1 CS subject concept revision. Evening: Work on a project feature. Weekend: Mock interview or contest. Consistency over 6 months beats any intensive sprint."
+  },
+  {
+    "question": "Can I get placed if I've never done competitive programming?",
+    "answer": "Yes. CP is helpful but not required. LeetCode problem-solving is more directly relevant to placements. Many top engineers never did CP — they focused on clean problem solving instead."
+  },
+  {
+    "question": "What if I freeze during a live coding interview?",
+    "answer": "Take a breath and think out loud. Say 'Let me break this down...' and start with brute force. Interviewers prefer someone who works through difficulty over someone who freezes silently."
+  },
+  {
+    "question": "How do I practice thinking out loud while coding?",
+    "answer": "Solve LeetCode problems verbally — explain your approach as if talking to someone. Do this daily for 2 weeks and it becomes natural. Recording yourself helps too."
+  },
+  {
+    "question": "What should I do the day before a big interview?",
+    "answer": "Light revision only — review your key projects and 5–10 recent problems. Don't cram new topics. Sleep 7–8 hours, prepare your setup (if virtual), and eat a proper meal."
+  },
+  {
+    "question": "How do I keep track of all my job applications?",
+    "answer": "Use a simple spreadsheet: Company, Role, Date Applied, Status, Next Step, Notes. Review it weekly. Tracking shows patterns and ensures no opportunity falls through the cracks."
+  },
+  {
+    "question": "What should I do immediately after a placement interview?",
+    "answer": "Write down the questions asked and how you answered them. Identify gaps in your preparation. Send a brief thank-you email to the recruiter if you have their contact."
+  },
+  {
+    "question": "What is the role of soft skills in technical placements?",
+    "answer": "Soft skills — communication, teamwork, curiosity, and ownership — are what differentiate equally-skilled candidates. They're assessed throughout every round, not just the HR round."
+  },
+  {
+    "question": "Should I mention awards from school (12th, etc.) on my college resume?",
+    "answer": "Only major ones — national olympiad medals, board toppers, etc. Skip school-level sports and generic participation certificates. Use that space for a technical achievement instead."
+  },
+  {
+    "question": "What is the most important thing I can do in my first year of engineering?",
+    "answer": "Learn to code properly — pick Python or C++, build one real project, and start solving basic DSA problems. First year habits compound massively by final year."
+  },
+  {
+    "question": "Is it worth targeting FAANG as a fresher from a Tier 2/3 college?",
+    "answer": "100% worth targeting. FAANG hires from all colleges — your skills and interview performance matter, not your institution. Many FAANG employees graduated from tier 2/3 colleges."
+  },
+  {
+    "question": "How do I find a mentor for placement guidance?",
+    "answer": "Reach out to seniors from your college who are placed at good companies, join Discord communities like Striver's or takeUforward, and connect with professionals on LinkedIn who post career advice."
+  },
+  {
+    "question": "How do I know if I'm interview-ready?",
+    "answer": "You're ready when you can: solve LeetCode medium problems in 20–30 minutes, explain any project on your resume in depth, answer core CS subject questions, and describe your thought process clearly."
+  },
+  {
+    "question": "What should I do if I get placed early in the campus season?",
+    "answer": "Celebrate briefly, then keep upskilling. A day-1 offer is security, not the finish line. Use remaining college time to build more advanced projects and prepare for the role you'll actually do."
+  },
+  {
+    "question": "What's the biggest mistake students make in placement preparation?",
+    "answer": "Grinding problems without understanding patterns, and neglecting projects. Solving 500 problems with no projects to show is less effective than 200 problems + 3 deployed projects."
+  },
+  {
+    "question": "How do I use my 1st and 2nd year productively for future placements?",
+    "answer": "Learn core programming, build 1–2 projects, understand web or ML basics, and start solving easy DSA problems. The students who use 1st/2nd year well have a massive advantage by 3rd year."
+  },
+  {
+    "question": "What is the best project type to showcase for a software engineering role?",
+    "answer": "A full-stack web app or an API-driven project with clean code, proper documentation, and a live deployment. Bonus if it solves a real problem, no matter how small."
+  },
+  {
+    "question": "Can I get placed without knowing system design?",
+    "answer": "For fresher roles, yes — system design is rarely tested. It becomes relevant for 2+ years of experience. Focus on DSA, clean code, and CS fundamentals for your first job."
+  },
+  {
+    "question": "What's the difference between a PPO and a regular campus placement offer?",
+    "answer": "A PPO comes from a previous internship — you've already proven yourself. Campus placement requires a fresh interview process. PPOs are generally preferred as they're guaranteed before the season."
+  },
+  {
+    "question": "How do I get an internship at a research lab (IITB, IISc, DRDO)?",
+    "answer": "Email professors directly with your CV and a research interest statement. Apply to SRFP (JNCASR) and IAS/SN Bose fellowship programs. Good grades and relevant project work matter here."
+  },
+  {
+    "question": "Should I work on AI/ML even if I want a software engineering role?",
+    "answer": "Having basic ML knowledge is a plus but not required for SWE. However, knowing ML tools and concepts differentiates you at AI-driven companies like Google, Meta, and Microsoft."
+  },
+  {
+    "question": "How do I handle a technical interview in a language I haven't used much?",
+    "answer": "Practice the syntax of your secondary language for 1–2 weeks before. Focus on your strongest language but be upfront if asked about another — honesty and learning ability are valued."
+  },
+  {
+    "question": "Is there any value in the GATE exam for a software engineering career?",
+    "answer": "GATE is useful for PSU jobs and M.Tech admission. For private sector SWE roles, it has minimal value. Prioritize DSA and product company prep unless PSU or academia interests you."
+  },
+  {
+    "question": "How do I approach a LeetCode problem I've never seen before?",
+    "answer": "Read carefully, identify the data structure involved, think brute force first, then optimize. Always clarify edge cases before coding. Verbalizing your approach is half the battle."
+  },
+  {
+    "question": "What's the best way to learn Docker and Kubernetes for placements?",
+    "answer": "Learn Docker basics (containers, images, compose) first. Kubernetes is rarely tested for freshers but knowing it is a plus for DevOps roles. Build a containerized project to make it stick."
+  },
+  {
+    "question": "Should I apply to service companies even if I want a product role?",
+    "answer": "Yes — as a safety net. Apply to product companies in parallel and prepare for both. Having a service company offer removes pressure during the product company interview process."
+  },
+  {
+    "question": "What is the STAR method and when do I use it?",
+    "answer": "Situation, Task, Action, Result — a framework for answering behavioral questions. Use it for questions starting with 'Tell me about a time when...' in HR and Amazon-style interviews."
+  },
+  {
+    "question": "How do I prepare for a machine learning engineer interview?",
+    "answer": "Revise ML algorithms (regression, trees, neural nets), coding (Python, NumPy, Pandas), statistics basics, and system design for ML pipelines. LeetCode DSA is still required."
+  },
+  {
+    "question": "Is it important to know cloud (AWS/GCP/Azure) for placements?",
+    "answer": "Not mandatory for most fresher SWE roles, but knowing one cloud platform basics (S3, EC2, Lambda) is a strong differentiator. For DevOps and data roles, it's nearly required."
+  },
+  {
+    "question": "How do I explain a gap in my academic record during an interview?",
+    "answer": "Be honest and brief. Focus on what you learned or did during that period. Then immediately redirect to your skills and current readiness. Interviewers appreciate candor over excuses."
+  },
+  {
+    "question": "Can I get an international job right after graduation?",
+    "answer": "It's possible but competitive. Companies like Booking.com, Atlassian, and SAP hire international freshers. Strong DSA, English fluency, and sometimes a visa sponsorship willingness are needed."
+  },
+  {
+    "question": "What's the difference between SDE-1, SDE-2, and SDE-3 roles?",
+    "answer": "SDE-1 is entry-level (freshers). SDE-2 is 3–5 years of experience with independent project ownership. SDE-3 is senior with system design responsibility. You enter as SDE-1."
+  },
+  {
+    "question": "How do I handle a coding interview if the question is ambiguous?",
+    "answer": "Ask clarifying questions immediately — input format, edge cases, expected time complexity. Interviewers appreciate this. It shows professional communication and avoids wasted effort."
+  },
+  {
+    "question": "What is the difference between abstract class and interface?",
+    "answer": "An abstract class can have method implementations and state. An interface only declares method signatures (in most languages). Use abstract class for shared behavior, interface for contracts."
+  },
+  {
+    "question": "How important is knowing OOP concepts for placement interviews?",
+    "answer": "Very. OOPS (Inheritance, Polymorphism, Abstraction, Encapsulation) is asked in almost every technical interview. Know definitions and real-world code examples for each principle."
+  },
+  {
+    "question": "Should I add coursework to my resume as a fresher?",
+    "answer": "Only if the courses are highly relevant and the names are industry-recognized (e.g., 'Machine Learning — Andrew Ng, Coursera'). Don't list your standard college subjects."
+  },
+  {
+    "question": "How do I find the right balance between learning and applying?",
+    "answer": "For every 3–4 weeks of learning a new concept, spend 1–2 weeks building something with it. Projects solidify knowledge and create portfolio pieces simultaneously."
+  },
+  {
+    "question": "How do I deal with a panel interview with multiple interviewers?",
+    "answer": "Make eye contact with the person asking the question but occasionally sweep the others. Be clear, structured, and confident. Panels are assessing both technical skill and how you handle pressure."
+  },
+  {
+    "question": "What's the best way to demonstrate leadership experience on a resume?",
+    "answer": "List roles like: 'Lead a team of 4 for X project', 'Organized college hackathon with 200+ participants', or 'Mentored 3 juniors in the coding club.' Quantify scope wherever possible."
+  },
+  {
+    "question": "Can I negotiate a joining date after accepting an offer?",
+    "answer": "Yes — email HR soon after accepting. Request your preferred date, give a clear reason, and confirm your commitment to joining. Most companies accommodate requests by 2–4 weeks."
+  },
+  {
+    "question": "How do I prepare for a role-specific interview (e.g., frontend, backend, ML)?",
+    "answer": "Besides general DSA, deep-dive into domain-specific concepts. Frontend: JS event loop, CSS layout, React internals. Backend: API design, DBs, caching. ML: model evaluation, feature engineering."
+  },
+  {
+    "question": "What is the importance of time and space complexity in interviews?",
+    "answer": "Always state the Big-O complexity of your solution. Interviewers expect you to analyze and optimize. 'My solution is O(n log n) in time and O(n) in space' — this shows maturity."
+  },
+  {
+    "question": "Should I use a Mac, Linux, or Windows for coding?",
+    "answer": "Any works. Linux (Ubuntu) is often preferred by developers for its terminal and tools. Mac is popular professionally. Windows with WSL2 is a strong compromise. Use what you're productive on."
+  },
+  {
+    "question": "How do I approach a system design question if I've never done it?",
+    "answer": "Clarify requirements, estimate scale, design high-level components (clients, servers, DB, cache), then drill into one component. Use diagrams verbally. Show structured thinking."
+  },
+  {
+    "question": "What is a take-home coding assignment and how should I approach it?",
+    "answer": "It's a project given to complete in 24–72 hours. Write clean, well-documented code, include a README, add tests if time permits, and deploy if possible. Treat it like professional work."
+  },
+  {
+    "question": "How do I build confidence before a placement interview?",
+    "answer": "Do 3–5 mock interviews with a peer or on Pramp. Confidence comes from reps. The more you simulate the experience, the less terrifying the real thing feels."
+  },
+  {
+    "question": "What's the ROI of a DSA course vs. free YouTube resources?",
+    "answer": "Free resources (Striver, Abdul Bari, NeetCode on YouTube) cover the same content as paid courses. Pay for a course only if you need accountability or a community, not for unique content."
+  },
+  {
+    "question": "Should I learn TypeScript or stick with JavaScript?",
+    "answer": "Learn TypeScript — it's become the industry standard for serious web development. Most modern companies use TS, and it shows code quality awareness. Adds minimal learning overhead if you know JS."
+  },
+  {
+    "question": "How do I explain why I want to join a specific company?",
+    "answer": "Be specific — mention their product, a recent engineering blog post, a feature you use, or their tech stack. 'I respect your culture' is generic. 'I've used your API and loved the design' is memorable."
+  },
+  {
+    "question": "What's the scope of AR/VR in tech careers?",
+    "answer": "Growing with Apple Vision Pro and Meta Quest, but still niche. Unity and C# are core skills. Treat it as a specialization on top of SWE skills, not a standalone entry-point career."
+  },
+  {
+    "question": "Is it too late to start learning to code in 3rd year?",
+    "answer": "No — 1.5–2 years is enough time to become highly hireable if you're focused. Many successful engineers started coding seriously in their 3rd year. Urgency is your advantage now."
+  },
+  {
+    "question": "What is the minimum project complexity needed to impress a recruiter?",
+    "answer": "A working app with: a backend, a database, a frontend or API endpoint, and a live deployment. It doesn't need to be innovative — it needs to be built, documented, and demo-able."
+  },
+  {
+    "question": "What's the one thing that separates placed students from unplaced ones?",
+    "answer": "Consistency. Students who solve 2 problems daily, apply regularly, revise CS subjects, and build projects — even without exceptional talent — almost always get placed. Showing up matters most."
+  }
+]

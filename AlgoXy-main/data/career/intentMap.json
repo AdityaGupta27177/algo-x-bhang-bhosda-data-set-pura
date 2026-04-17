@@ -1,0 +1,27 @@
+{
+  "role": [
+    "which role",
+    "best role",
+    "career option"
+  ],
+  "skills": [
+    "required skills",
+    "what should i learn",
+    "missing skills"
+  ],
+  "roadmap": [
+    "roadmap",
+    "30 day plan",
+    "what next"
+  ],
+  "resume": [
+    "resume",
+    "cv",
+    "ats"
+  ],
+  "project": [
+    "project",
+    "portfolio",
+    "build"
+  ]
+}
